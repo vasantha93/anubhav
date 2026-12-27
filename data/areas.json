@@ -1,0 +1,121 @@
+{
+ "town": "Salem",
+ "radius_m": 1000,
+ "fetched": "2026-12-22",
+ "source": "\u00a9 OpenStreetMap contributors (ODbL)",
+ "areas": [
+  {
+   "name": "Fairlands",
+   "lat": 11.67581,
+   "lon": 78.14327,
+   "counts": {
+    "schools": 3,
+    "hospitals": 55,
+    "food_places": 6,
+    "offices": 6,
+    "clothes_shops": 2,
+    "phone_shops": 1,
+    "bus_stations": 1
+   }
+  },
+  {
+   "name": "Hasthampatti",
+   "lat": 11.67642,
+   "lon": 78.15814,
+   "counts": {
+    "offices": 4,
+    "hospitals": 29,
+    "schools": 3
+   }
+  },
+  {
+   "name": "Ammapet",
+   "lat": 11.65882,
+   "lon": 78.18095,
+   "counts": {
+    "colleges": 4,
+    "schools": 4,
+    "hospitals": 7,
+    "offices": 2
+   }
+  },
+  {
+   "name": "Suramangalam",
+   "lat": 11.6749,
+   "lon": 78.10605,
+   "counts": {
+    "food_places": 2,
+    "hospitals": 1,
+    "offices": 2,
+    "phone_shops": 1
+   }
+  },
+  {
+   "name": "Gugai",
+   "lat": 11.64319,
+   "lon": 78.15082,
+   "counts": {
+    "schools": 4,
+    "hospitals": 16,
+    "tailors": 2
+   }
+  },
+  {
+   "name": "Shevapet",
+   "lat": 11.65154,
+   "lon": 78.14741,
+   "counts": {
+    "schools": 2,
+    "food_places": 1,
+    "phone_shops": 1,
+    "clothes_shops": 1,
+    "hospitals": 10
+   }
+  },
+  {
+   "name": "Alagapuram",
+   "lat": 11.68617,
+   "lon": 78.14841,
+   "counts": {
+    "schools": 1
+   }
+  },
+  {
+   "name": "Kondalampatti",
+   "lat": 11.63056,
+   "lon": 78.12485,
+   "counts": {
+    "schools": 2,
+    "hospitals": 3
+   }
+  },
+  {
+   "name": "Swarnapuri",
+   "lat": 11.67373,
+   "lon": 78.13855,
+   "counts": {
+    "hospitals": 52,
+    "food_places": 6,
+    "clothes_shops": 3,
+    "offices": 7,
+    "schools": 1,
+    "phone_shops": 4,
+    "bus_stations": 1
+   }
+  },
+  {
+   "name": "New Bus Stand",
+   "lat": 11.66909,
+   "lon": 78.1394,
+   "counts": {
+    "schools": 3,
+    "hospitals": 55,
+    "food_places": 6,
+    "offices": 6,
+    "clothes_shops": 1,
+    "phone_shops": 4,
+    "bus_stations": 1
+   }
+  }
+ ]
+}

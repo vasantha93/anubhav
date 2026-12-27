@@ -1,0 +1,1019 @@
+# Every kind of question Anubhav can answer. Edit this file to teach it more, then restart.
+# "@name" starts a topic. "?" lines are ways people ask it; the model learns from them. "en:" and "ta:" are the answer.
+# A topic with no answer here is worked out in code (bot.py) from the founder's plan, the stories and the map.
+# BIZ stands for any business, AREA for any area, NUM for any amount.
+
+@which
+? which business is best for me
+? what business can I start
+? suggest a good business
+? give me some business ideas
+? I don't know which business to do
+? which business gives more profit
+? best business in salem
+? what can I do with NUM rupees
+? low investment business ideas
+? small business ideas for women
+? business with less money
+? I have only NUM which business can I start
+? I want to start something but I am confused
+? recommend a business for me
+? help me choose
+? enna business pannalam
+? kammi mudhaleedu business sollunga
+? entha business nalla irukum
+? என்ன தொழில் செய்யலாம்
+? எந்த தொழில் சிறந்தது
+? குறைந்த முதலீட்டில் என்ன தொழில்
+? எனக்கு ஏற்ற தொழில் சொல்லுங்கள்
+? NUM ரூபாயில் என்ன தொழில் தொடங்கலாம்
+? பெண்களுக்கு ஏற்ற தொழில்
+
+@home
+? which business can I do from home
+? work from home business for housewives
+? home based business ideas
+? can I do BIZ from home
+? I can't leave home because of my children
+? business I can run in my house
+? without a shop what can I do
+? veetula irunthu enna business pannalam
+? veetil irundhe seyya mudiyuma
+? வீட்டிலிருந்து என்ன தொழில் செய்யலாம்
+? வீட்டிலேயே செய்யும் தொழில்
+? குடும்பத் தலைவிகளுக்கு வீட்டுத் தொழில்
+? BIZ வீட்டிலிருந்து செய்யலாமா
+
+@list
+? what businesses do you know
+? which businesses are supported
+? list all businesses
+? how many businesses do you cover
+? show me all business types
+? do you have other businesses
+? only three businesses are there
+? என்னென்ன தொழில்கள் உள்ளன
+? எல்லாத் தொழில்களையும் காட்டு
+? உங்களுக்குத் தெரிந்த தொழில்கள் என்ன
+
+@start
+? how to start BIZ
+? how do I start a BIZ
+? steps to open BIZ
+? what should I do first
+? how to begin my business
+? procedure to start a business
+? guide me to start BIZ
+? I am new where do I begin
+? tell me about BIZ
+? explain BIZ business
+? details of BIZ
+? give me a plan for BIZ
+? BIZ eppadi start panrathu
+? BIZ epdi aarambikirathu
+? BIZ தொடங்குவது எப்படி
+? எப்படி தொழில் தொடங்குவது
+? முதலில் என்ன செய்ய வேண்டும்
+? BIZ பற்றி சொல்லுங்கள்
+
+@idea
+? is BIZ profitable
+? will BIZ work in salem
+? is BIZ a good business
+? is it worth starting BIZ
+? is my idea good
+? can I succeed with BIZ
+? how much should I sell daily
+? how many orders a day do I need
+? what is my daily target
+? how much to sell to survive
+? when will I break even
+? I want to start BIZ
+? I want to open BIZ in AREA
+? I am planning BIZ
+? will my shop succeed
+? BIZ labama irukuma
+? BIZ nalla pogumaa
+? oru naalaiku evlo vikkanum
+? BIZ லாபகரமானதா
+? BIZ நன்றாகப் போகுமா
+? தினமும் எவ்வளவு விற்க வேண்டும்
+? என் யோசனை சரியா
+? BIZ தொடங்க விரும்புகிறேன்
+
+@earn
+? how much can I earn from BIZ
+? how much profit will I get in a month
+? monthly income from BIZ
+? what is the income in BIZ
+? how much money will I make
+? expected profit per month
+? how much salary can I take
+? can I earn NUM a month
+? maasam evlo varum
+? BIZ la evlo sambadhikalam
+? மாதம் எவ்வளவு சம்பாதிக்கலாம்
+? BIZ வருமானம் எவ்வளவு
+? மாத லாபம் எவ்வளவு கிடைக்கும்
+
+@money
+? how much money do I need to start
+? how much investment for BIZ
+? what is the cost of starting BIZ
+? capital needed for BIZ
+? how can I get a loan
+? which loan is best for me
+? how to get money for my business
+? what schemes are there for women
+? government help for small business
+? is there any subsidy
+? I don't have enough money
+? where do I get funding
+? BIZ ku evlo mudhaleedu venum
+? loan eppadi vaangurathu
+? BIZ தொடங்க எவ்வளவு பணம் தேவை
+? கடன் எப்படி வாங்குவது
+? அரசு உதவி கிடைக்குமா
+? பெண்களுக்கான திட்டங்கள் என்ன
+? மானியம் கிடைக்குமா
+? முதலீடு எவ்வளவு
+
+@buy
+? what equipment do I need for BIZ
+? what things should I buy to start
+? which machines are needed
+? list of items to buy for BIZ
+? what materials do I need
+? what do I need to open BIZ
+? tools required for BIZ
+? enna porul vaanganum
+? என்னென்ன பொருட்கள் வாங்க வேண்டும்
+? BIZ தொடங்க என்ன தேவை
+? என்ன இயந்திரம் வேண்டும்
+? என்ன கருவிகள் தேவை
+
+@risk
+? why do shops close
+? what are the risks in BIZ
+? why did others fail
+? what problems will I face in BIZ
+? what mistakes should I avoid
+? what can go wrong
+? disadvantages of BIZ
+? what should I be careful about
+? reasons for failure
+? yen kadai moodranga
+? என்ன ஆபத்து உள்ளது
+? ஏன் கடைகள் மூடப்படுகின்றன
+? என்ன தவறு செய்யக் கூடாது
+? BIZ தொழிலில் என்ன பிரச்சனை வரும்
+
+@place
+? which area is best for my business
+? where should I open BIZ
+? best place in salem for BIZ
+? good location for a shop
+? is AREA good for BIZ
+? which area has low rent
+? how is AREA for business
+? where are more customers
+? which place has less competition
+? enga kadai podalam
+? AREA nalla idama
+? என் தொழிலுக்கு எந்த இடம் சிறந்தது
+? எங்கே கடை திறக்கலாம்
+? AREA பகுதி எப்படி
+? எந்தப் பகுதியில் வாடகை குறைவு
+
+@register
+? what licence do I need
+? how to register my business
+? is GST needed
+? do I need FSSAI
+? what documents are required
+? how to get udyam certificate
+? is a trade licence compulsory
+? papers needed to open a shop
+? license venuma
+? என்ன உரிமம் வேண்டும்
+? தொழிலை எப்படிப் பதிவு செய்வது
+? GST தேவையா
+? என்ன ஆவணங்கள் வேண்டும்
+
+@mentor
+? can I talk to someone who did this
+? I want to speak to a shop owner
+? connect me with an experienced person
+? book a call with a mentor
+? can a real person help me
+? anubavam ullavanga kitta pesanum
+? அனுபவம் உள்ளவரிடம் பேச வேண்டும்
+? கடைக்காரரிடம் பேசலாமா
+
+@week
+? show my profit this week
+? how much did I earn this week
+? what is my balance
+? show my accounts
+? did I make a profit or loss
+? my sales summary
+? intha vaaram labam evlo
+? இந்த வாரம் எவ்வளவு லாபம்
+? என் கணக்கைக் காட்டு
+
+@daily
+? how do I enter my daily sales
+? where do I write my expenses
+? how to add today's income
+? how to record sales here
+? கணக்கை எப்படி எழுதுவது
+? இன்றைய விற்பனையை எப்படிச் சேர்ப்பது
+
+@interview
+? what questions will the bank ask
+? help me prepare for the bank interview
+? practise bank questions with me
+? bank manager enna kepparu
+? வங்கியில் என்ன கேட்பார்கள்
+? வங்கி நேர்காணலுக்குத் தயார் செய்ய வேண்டும்
+
+@loanfile
+? how do I show income proof to the bank
+? I need a bigger loan to expand
+? make my loan file
+? how to prove my income
+? வருமானச் சான்று எப்படிக் கொடுப்பது
+
+@report
+? I need a project report
+? make a business plan for me
+? how to write a business plan
+? bank is asking for a project report
+? திட்ட அறிக்கை வேண்டும்
+? பிசினஸ் பிளான் எப்படி எழுதுவது
+
+@message
+? write a message for my customers
+? give me a whatsapp message to send
+? make an advertisement text
+? write a promotion message
+? வாடிக்கையாளருக்கு அனுப்ப ஒரு செய்தி எழுது
+? விளம்பரச் செய்தி வேண்டும்
+
+@menu
+? make a menu page
+? I want to share my price list
+? create a menu link for my shop
+? என் விலைப் பட்டியலைப் பகிர வேண்டும்
+
+@emi
+? what is the EMI for NUM
+? how much monthly instalment for NUM loan
+? how much interest will I pay on NUM
+? if I take a loan of NUM how much should I repay
+? loan repayment calculation
+? NUM loan ku maasam evlo kattanum
+? NUM கடனுக்கு மாதம் எவ்வளவு கட்ட வேண்டும்
+? தவணை எவ்வளவு வரும்
+? வட்டி எவ்வளவு
+
+@compare
+? BIZ or BIZ which is better
+? which is more profitable BIZ or BIZ
+? compare BIZ and BIZ
+? difference between BIZ and BIZ
+? should I choose BIZ or BIZ
+? BIZ aa BIZ aa ethu nallathu
+? BIZ அல்லது BIZ எது சிறந்தது
+? BIZ BIZ ஒப்பிடு
+
+@close
+? I want to close my shop
+? I have closed my business
+? I am shutting down
+? என் கடையை மூடப் போகிறேன்
+
+@pricing
+? how to fix my price
+? what price should I charge
+? how do I set the selling price
+? my price is too low what to do
+? customers say my price is high
+? should I give a discount
+? when can I increase my price
+? evlo vilai vekkalam
+? விலை எப்படி வைப்பது
+? என்ன விலைக்கு விற்க வேண்டும்
+? தள்ளுபடி கொடுக்கலாமா
+en: To set a price:\n• Add up everything one sale uses: material, gas or power, packing, travel.\n• Add your own working time.\n• Add a share of rent.\n• Check what three nearby shops charge.\n\nA simple check: if it costs ₹40, a price near ₹57 leaves you 30%. If your price has to be higher than others, show the reason: fresher, faster, or finished better. Raise prices in small steps and tell regular customers one week before.
+ta: விலை வைக்க:\n• ஒரு விற்பனைக்கான எல்லாச் செலவையும் கூட்டுங்கள்: பொருள், கேஸ் அல்லது மின்சாரம், பேக்கிங், பயணம்.\n• உங்கள் நேரத்தைச் சேருங்கள்.\n• வாடகையில் ஒரு பங்கைச் சேருங்கள்.\n• அருகில் உள்ள மூன்று கடைகளின் விலையைப் பாருங்கள்.\n\nஎளிய கணக்கு: செலவு ₹40 என்றால், சுமார் ₹57 விலை வைத்தால் 30% மிஞ்சும். விலையைச் சிறிது சிறிதாக உயர்த்துங்கள். ஒரு வாரம் முன்பே வழக்கமான வாடிக்கையாளர்களிடம் சொல்லுங்கள்.
+
+@customers
+? how to get customers
+? how do I find my first customers
+? how to attract more people to my shop
+? how to do marketing with low cost
+? how to advertise my business
+? nobody knows about my shop
+? how to promote BIZ
+? customers eppadi varuvanga
+? வாடிக்கையாளர்களை எப்படிப் பெறுவது
+? எப்படி விளம்பரம் செய்வது
+? புது வாடிக்கையாளர்கள் எப்படி வருவார்கள்
+en: Your first customers are close by:\n• Tell 20 people you know what you sell, the price and your number.\n• Give a paid trial, not a free one. People who pay tell you the truth.\n• Put your shop on Google Maps. It is free.\n• Post one clear photo a day on WhatsApp Status.\n• Ask each happy customer to bring one friend, and thank both.\n\nPick two of these and do them every day for two weeks before you spend on printing.
+ta: முதல் வாடிக்கையாளர்கள் அருகிலேயே இருக்கிறார்கள்:\n• தெரிந்த 20 பேரிடம் என்ன விற்கிறீர்கள், விலை, உங்கள் எண் சொல்லுங்கள்.\n• இலவசமாக அல்ல, சிறு பணம் வாங்கி மாதிரி கொடுங்கள்.\n• Google Maps-ல் கடையைச் சேருங்கள். இலவசம்.\n• தினமும் ஒரு நல்ல படத்தை வாட்ஸ்அப் ஸ்டேட்டஸில் போடுங்கள்.\n• திருப்தியான ஒவ்வொருவரிடமும் ஒரு நண்பரை அழைத்து வரச் சொல்லுங்கள்.\n\nஇதில் இரண்டை இரண்டு வாரம் தினமும் செய்யுங்கள். அதன் பிறகு அச்சு விளம்பரத்துக்குச் செலவு செய்யலாம்.
+chips: Write a customer message|வாடிக்கையாளர் செய்தி எழுது|customer message
+
+@lowsales
+? my sales are low what should I do
+? business is slow
+? no customers are coming
+? sales dropped this month
+? how to increase my sales
+? I am making a loss
+? how to improve my business
+? viyabaram illa enna panrathu
+? viyabaram kammiya iruku
+? விற்பனை குறைந்துவிட்டது என்ன செய்வது
+? வியாபாரம் சரியில்லை
+? நஷ்டம் ஆகிறது
+? விற்பனையை அதிகரிப்பது எப்படி
+en: When sales are low, find the cause before you cut the price:\n• Fewer people coming? Check what changed on the street: a new shop, a holiday, road work.\n• Same people buying less? Ask five regulars what they buy elsewhere.\n• Selling but nothing left? Your cost has gone up. Work out the cost of one sale again.\n\nThis week: stop your slowest item, call ten old customers, and write down every sale. If two months pass below break-even, reduce rent or hours before you borrow.
+ta: விற்பனை குறைந்தால், விலையைக் குறைக்கும் முன் காரணத்தைப் பாருங்கள்:\n• வருபவர்கள் குறைவா? புதிய கடை, விடுமுறை, சாலைப் பணி போன்ற மாற்றத்தைப் பாருங்கள்.\n• அதே ஆட்கள் குறைவாக வாங்குகிறார்களா? ஐந்து பேரிடம் கேளுங்கள்.\n• விற்றும் மீதி இல்லையா? ஒரு விற்பனையின் செலவை மீண்டும் கணக்கிடுங்கள்.\n\nஇந்த வாரம்: மெதுவாக விற்கும் பொருளை நிறுத்துங்கள், பத்துப் பழைய வாடிக்கையாளர்களை அழையுங்கள், ஒவ்வொரு விற்பனையையும் எழுதுங்கள். இரண்டு மாதம் சமநிலைக்குக் கீழே இருந்தால், கடன் வாங்கும் முன் வாடகையையோ நேரத்தையோ குறையுங்கள்.
+chips: See my week|என் வாரம்|this week
+
+@rivals
+? how to handle competition
+? there are many shops like mine nearby
+? a new shop opened next to me
+? how to beat competitors
+? big shops are selling cheaper
+? pakkathula innoru kadai vanthuduchu
+? போட்டியை எப்படிச் சமாளிப்பது
+? பக்கத்தில் புதிய கடை வந்துவிட்டது
+? அருகில் நிறைய கடைகள் உள்ளன
+en: Don't start with a price fight. The shop with more savings wins that.\n• Visit the other shop as a customer. Note the price, the waiting time and what is missing.\n• Choose one thing to be known for: earliest opening, a fixed delivery time, one special item, or honest billing.\n• Hold your regulars with a monthly plan or a card.\n\nIf five shops already sell the same thing within a short walk, choose another street or another item.
+ta: விலைச் சண்டையில் இறங்காதீர்கள். அதிகப் பணம் உள்ளவரே அதில் வெல்வார்.\n• அந்தக் கடைக்கு வாடிக்கையாளராகச் செல்லுங்கள். விலை, காத்திருக்கும் நேரம், அங்கே இல்லாதது என்ன என்று பாருங்கள்.\n• ஒரு விஷயத்தில் பெயர் எடுங்கள்: சீக்கிரம் திறப்பது, சரியான நேர டெலிவரி, ஒரு சிறப்புப் பொருள், நேர்மையான பில்.\n• வழக்கமானவர்களுக்கு மாதத் திட்டம் கொடுங்கள்.\n\nநடக்கும் தூரத்தில் ஐந்து கடைகள் ஏற்கனவே இருந்தால், வேறு தெருவையோ வேறு பொருளையோ தேர்வு செய்யுங்கள்.
+
+@credit
+? customers are not paying me
+? should I give goods on credit
+? how to collect pending money
+? people buy and say they will pay later
+? how to say no to credit
+? kadan kettu thontharavu
+? கடன் கொடுக்கலாமா
+? வாடிக்கையாளர் பணம் தரவில்லை
+? பாக்கியை எப்படி வசூலிப்பது
+en: Selling on credit is one of the common reasons small shops close.\n• Decide one limit, for example ₹500 for each person and seven days. Write it on a board so you don't have to say no yourself.\n• For large orders take half before you start.\n• For old dues, send a polite message with the exact amount and date, then call after three days. Offer two small payments.\n• Give no new credit until the old amount is cleared.
+ta: கடனுக்கு விற்பது சிறு கடைகள் மூடப்படுவதற்கு ஒரு பொதுவான காரணம்.\n• ஒரு வரம்பு வையுங்கள்: ஒருவருக்கு ₹500, ஏழு நாள். பலகையில் எழுதிவிட்டால் நீங்களே மறுக்க வேண்டியதில்லை.\n• பெரிய ஆர்டருக்குத் தொடங்கும் முன் பாதிப் பணம் வாங்குங்கள்.\n• பழைய பாக்கிக்கு, தொகையும் தேதியும் சொல்லி மரியாதையாகச் செய்தி அனுப்புங்கள். மூன்று நாள் கழித்து அழையுங்கள்.\n• பழையது தீரும் வரை புதிய கடன் வேண்டாம்.
+
+@rent
+? how much rent can I afford
+? how to talk to the shop owner about rent
+? the owner wants to increase the rent
+? how much advance is normal
+? should I sign a rent agreement
+? what to check before renting a shop
+? should I buy or rent a shop
+? vaadagai romba athigam
+? எவ்வளவு வாடகை கொடுக்கலாம்
+? வாடகையை உயர்த்தச் சொல்கிறார்
+? வாடகை ஒப்பந்தம் அவசியமா
+? முன்பணம் எவ்வளவு
+en: Before you pay any advance:\n• Keep rent below a tenth to a sixth of the sales you expect.\n• Stand there at your busiest hour for one day and count people.\n• Get it in writing: rent, advance, how much it can rise each year, notice period, and who pays for water, power and repairs.\n• Ask why the last shop left.\n• Try for three years with a fixed yearly increase.\n\nA rent rise is one of the reasons people in our stories gave for closing, so the written increase matters more than a small discount today.
+ta: முன்பணம் கொடுக்கும் முன்:\n• எதிர்பார்க்கும் விற்பனையில் பத்தில் ஒரு பங்கு முதல் ஆறில் ஒரு பங்குக்குள் வாடகை இருக்கட்டும்.\n• கூட்டம் வரும் நேரத்தில் ஒரு நாள் அங்கே நின்று எண்ணுங்கள்.\n• எழுதி வாங்குங்கள்: வாடகை, முன்பணம், ஆண்டு உயர்வு, காலி செய்யும் அவகாசம், தண்ணீர், மின்சாரம், பழுதுச் செலவு யாருடையது.\n• முந்தைய கடை ஏன் போனது என்று கேளுங்கள்.\n• மூன்று ஆண்டு ஒப்பந்தம், நிலையான உயர்வு என்று கேளுங்கள்.\n\nஎங்கள் அனுபவங்களில் பலர் கடை மூடியதற்கு வாடகை உயர்வையும் காரணமாகச் சொன்னார்கள்.
+
+@workers
+? how to hire workers
+? how much salary should I pay my helper
+? when should I hire someone
+? my worker left suddenly
+? I need staff for my shop
+? how to manage employees
+? can my family members work with me
+? velaikku aal venum
+? வேலைக்கு ஆள் எப்படி எடுப்பது
+? சம்பளம் எவ்வளவு கொடுக்க வேண்டும்
+? உதவியாளர் வேண்டும்
+en: Hire when you are turning away paid work every week, not before.\n• Start with part-time help for your busiest hours.\n• Agree the pay, the timing, the weekly off and the notice period on paper.\n• Ask two nearby shops what they pay, and check the Tamil Nadu minimum wage for your trade with the Labour Department.\n• Teach one task at a time, and make sure a second person knows it.\n• Keep cash handling with you at first.\n\nTest it with numbers: one helper at ₹10,000 a month needs about ₹385 of extra profit every working day.
+ta: பணம் தரும் வேலையை ஒவ்வொரு வாரமும் மறுக்கும் நிலை வந்தால்தான் ஆள் எடுங்கள்.\n• முதலில் கூட்ட நேரத்துக்கு மட்டும் பகுதி நேர உதவி.\n• சம்பளம், நேரம், வார விடுமுறை, முன்னறிவிப்பு ஆகியவற்றை எழுதுங்கள்.\n• அருகில் இரண்டு கடைகளில் சம்பளம் கேளுங்கள். தமிழ்நாடு குறைந்தபட்ச ஊதியத்தைத் தொழிலாளர் துறையில் உறுதி செய்யுங்கள்.\n• ஒரு நேரத்தில் ஒரு வேலையைக் கற்றுக்கொடுங்கள்.\n• தொடக்கத்தில் பணத்தை நீங்களே கையாளுங்கள்.\n\nகணக்கு: மாதம் ₹10,000 சம்பளத்துக்கு, ஒவ்வொரு வேலை நாளும் சுமார் ₹385 கூடுதல் லாபம் தேவை.
+
+@suppliers
+? where can I buy raw materials
+? how to find a good supplier
+? where to get wholesale stock
+? how to buy cheaper
+? where to buy items for BIZ in salem
+? supplier is giving bad quality
+? wholesale enga kidaikum
+? மொத்த விலையில் எங்கே வாங்குவது
+? பொருட்களை எங்கே வாங்கலாம்
+? சப்ளையர் எப்படிக் கண்டுபிடிப்பது
+en: I don't have a checked list of suppliers, so I won't name one. Here is how to find a good one:\n• Ask two running shops, a little away from your area, where they buy.\n• Take prices from three sellers for the same quality and quantity.\n• Buy a small lot first, and check the weight and the date.\n• Pay cash or UPI, and keep every bill.\n• Join two or three shops to buy together. The rate drops for all of you.\n• Always keep a second supplier's number.
+ta: சரிபார்த்த சப்ளையர் பட்டியல் என்னிடம் இல்லை. அதனால் பெயர் சொல்ல மாட்டேன். கண்டுபிடிக்கும் வழி:\n• சற்றுத் தள்ளி உள்ள இரண்டு கடைகளில் எங்கே வாங்குகிறார்கள் என்று கேளுங்கள்.\n• ஒரே தரம், ஒரே அளவுக்கு மூன்று பேரிடம் விலை கேளுங்கள்.\n• முதலில் சிறிதளவு வாங்கி, எடையையும் தேதியையும் பாருங்கள்.\n• ரொக்கம் அல்லது UPI-யில் கொடுத்து, பில்லை வைத்திருங்கள்.\n• இரண்டு மூன்று கடைகள் சேர்ந்து வாங்கினால் விலை குறையும்.\n• இன்னொரு சப்ளையர் எண்ணையும் வைத்திருங்கள்.
+
+@waste
+? how to reduce wastage
+? food is getting wasted every day
+? how to cut my costs
+? my expenses are too high
+? how to manage stock
+? unsold items what to do
+? selavu kammi panna enna seiyalam
+? செலவை எப்படிக் குறைப்பது
+? பொருட்கள் வீணாகிறது
+? சரக்கை எப்படி நிர்வகிப்பது
+en: To waste less and spend less:\n• Write down what was left over each night for one week. One or two items usually cause most of it.\n• Make or buy for orders you already have, plus a small extra.\n• Use the oldest stock first.\n• Sell what won't keep at a lower price in the last hour.\n• Check your three biggest costs every month. The small ones matter less.\n\nTell me \"wasted 6 meals\" in the evening and I'll count what waste costs you each week.
+ta: வீணாவதையும் செலவையும் குறைக்க:\n• ஒரு வாரம், தினமும் இரவில் மீந்ததை எழுதுங்கள். பெரும்பாலும் ஒன்றிரண்டு பொருட்களே காரணம்.\n• கையில் உள்ள ஆர்டருக்கும் கொஞ்சம் கூடுதலுக்கும் மட்டும் தயாரியுங்கள்.\n• பழைய சரக்கை முதலில் பயன்படுத்துங்கள்.\n• தாங்காத பொருளைக் கடைசி நேரத்தில் குறைந்த விலைக்கு விற்றுவிடுங்கள்.\n• மூன்று பெரிய செலவுகளை மாதந்தோறும் பாருங்கள்.\n\nமாலையில் \"6 சாப்பாடு வீணானது\" என்று சொல்லுங்கள். வாரம் எவ்வளவு இழப்பு என்று கணக்கிடுகிறேன்.
+
+@refused
+? my loan was rejected
+? bank refused to give a loan
+? bank is not giving me money
+? I have no collateral
+? I have no property for security
+? my cibil score is low
+? loan without security
+? bank la loan kudukala
+? வங்கி கடன் தரவில்லை
+? கடன் நிராகரிக்கப்பட்டது
+? பிணை இல்லாமல் கடன் கிடைக்குமா
+? சிபில் ஸ்கோர் குறைவாக உள்ளது
+en: A refusal is not the end:\n• Ask the bank for the reason in writing.\n• MUDRA loans are meant to be given without collateral. If a branch insists on security, ask for the lead bank manager or the District Industries Centre.\n• Low credit score? Get your free yearly report, clear small dues first, and don't apply at many banks in the same month.\n• No income proof? Record 60 days of sales here and carry the loan file.\n• Ask for a smaller amount first and repay it on time.\n• A self-help group loan can come sooner.\n\nNever pay an agent who promises an approved loan.
+ta: மறுப்பு முடிவு அல்ல:\n• காரணத்தை எழுத்தில் கேளுங்கள்.\n• முத்ரா கடன் பிணை இல்லாமல் தர வேண்டிய கடன். கிளை பிணை கேட்டால், முன்னோடி வங்கி மேலாளரிடமோ மாவட்ட தொழில் மையத்திலோ கேளுங்கள்.\n• சிபில் குறைவா? இலவச ஆண்டு அறிக்கையைப் பாருங்கள், சிறு பாக்கிகளை முதலில் அடையுங்கள், ஒரே மாதத்தில் பல வங்கிகளில் விண்ணப்பிக்காதீர்கள்.\n• வருமானச் சான்று இல்லையா? 60 நாள் விற்பனையை இங்கே பதிந்து, கடன் கோப்பை எடுத்துச் செல்லுங்கள்.\n• முதலில் சிறிய தொகை கேளுங்கள்.\n\nகடன் உறுதி என்று சொல்லும் முகவருக்குப் பணம் கொடுக்காதீர்கள்.
+chips: Practise the bank interview|வங்கி நேர்காணல் பயிற்சி|bank interview
+
+@fraud
+? someone asked money to get me a loan
+? is this loan app safe
+? an agent wants a fee
+? how to avoid cheating
+? I got a call saying my loan is approved
+? is it a fraud
+? loan app thontharavu
+? கடன் வாங்கித் தர பணம் கேட்கிறார்கள்
+? இந்த லோன் ஆப் பாதுகாப்பானதா
+? ஏமாற்றாமல் இருப்பது எப்படி
+en: Stop and check first:\n• A real bank does not ask for a fee by UPI before it gives a loan.\n• Nobody honest needs your OTP, PIN or card number.\n• Apply for MUDRA only at a bank branch or on the official site.\n• Loan apps that ask for your contacts and photos often use them to threaten people. Don't install them.\n\nIf you have already paid, call 1930, the national cyber fraud line, straight away, and tell your bank. You can also report it at cybercrime.gov.in.
+ta: முதலில் நிறுத்திப் பாருங்கள்:\n• உண்மையான வங்கி, கடன் தரும் முன் UPI-யில் கட்டணம் கேட்காது.\n• OTP, PIN, கார்டு எண்ணை யாருக்கும் சொல்லாதீர்கள்.\n• முத்ரா கடனை வங்கிக் கிளையிலோ அதிகாரபூர்வ தளத்திலோ மட்டும் விண்ணப்பியுங்கள்.\n• தொடர்பு எண்களையும் படங்களையும் கேட்கும் கடன் ஆப்களை நிறுவாதீர்கள்.\n\nஏற்கனவே பணம் கொடுத்திருந்தால் உடனே 1930 என்ற சைபர் மோசடி எண்ணை அழைத்து, வங்கியிடமும் சொல்லுங்கள். cybercrime.gov.in தளத்திலும் புகார் செய்யலாம்.
+
+@moneylender
+? should I borrow from a moneylender
+? daily interest loan is ok
+? I have a debt with high interest
+? private finance is giving money fast
+? kanthu vatti ku vaangalama
+? வட்டிக்காரரிடம் கடன் வாங்கலாமா
+? கந்துவட்டி பிரச்சனை
+? வட்டி அதிகமாக உள்ளது
+en: Please try not to. A loan at ₹10 a month for every ₹100 costs 120% a year. ₹20,000 then costs ₹2,000 every month and the loan itself does not get smaller.\n\nBetter ways first: your self-help group, a MUDRA loan, a gold loan from a bank, or starting smaller with paid orders.\n\nIf you already have such a loan, ask a bank or your group about replacing it with a cheaper one, and pay the costliest loan first. If a lender threatens you, Tamil Nadu has a law against exorbitant interest. You can go to the police or the Collector's office.
+ta: முடிந்தவரை வேண்டாம். ₹100-க்கு மாதம் ₹10 வட்டி என்றால் ஆண்டுக்கு 120%. ₹20,000 கடனுக்கு மாதம் ₹2,000 வட்டி மட்டுமே; அசல் குறையாது.\n\nமுதலில் இவற்றைப் பாருங்கள்: மகளிர் குழு, முத்ரா கடன், வங்கி நகைக் கடன், அல்லது ஆர்டர் பணத்துடன் சிறிதாகத் தொடங்குவது.\n\nஏற்கனவே இப்படிக் கடன் இருந்தால், குறைந்த வட்டிக் கடனாக மாற்ற வங்கியிலோ குழுவிலோ கேளுங்கள். மிரட்டினால், தமிழ்நாட்டில் கந்துவட்டித் தடைச் சட்டம் உள்ளது. காவல் நிலையத்திலோ ஆட்சியர் அலுவலகத்திலோ புகார் செய்யலாம்.
+chips: Safer ways to get money|பாதுகாப்பான வழிகள்|money
+
+@online
+? how to sell online
+? should I join swiggy or zomato
+? how to sell on amazon or meesho
+? how to use whatsapp business
+? can I sell through instagram
+? how to get orders online
+? do I need a website
+? online la eppadi vikkirathu
+? ஆன்லைனில் எப்படி விற்பது
+? ஸ்விக்கியில் சேரலாமா
+? இன்ஸ்டாகிராமில் விற்கலாமா
+en: Start with what is free:\n• WhatsApp Business: add your items, prices and opening hours.\n• Google Maps: add your shop, then ask customers for a review.\n• Instagram: one real photo or a short video of your work each day.\n\nDelivery apps bring orders but keep a share of each bill. Work out your price after their share before you join. Selling through apps can also need GST, so ask before you sign.\n\nYou can make a menu page here once you have recorded a sale.
+ta: இலவசமானதில் தொடங்குங்கள்:\n• WhatsApp Business: பொருட்கள், விலை, நேரம் சேருங்கள்.\n• Google Maps: கடையைச் சேர்த்து, வாடிக்கையாளர்களிடம் மதிப்புரை கேளுங்கள்.\n• Instagram: தினமும் ஒரு உண்மையான படம் அல்லது குறுவீடியோ.\n\nடெலிவரி ஆப்கள் ஆர்டர் தரும், ஆனால் ஒவ்வொரு பில்லிலும் ஒரு பங்கு எடுக்கும். அதைக் கழித்து விலையைக் கணக்கிட்ட பிறகு சேருங்கள். சில நேரம் GST தேவைப்படும்; முன்பே கேளுங்கள்.
+chips: Make my menu page|என் மெனு பக்கம்|my menu link
+
+@upi
+? how to accept UPI payments
+? how to get a QR code for my shop
+? should I take gpay or cash
+? how to accept card payment
+? customer says he paid but I didn't get the money
+? gpay eppadi vaikirathu
+? கடைக்கு QR கோடு எப்படி வாங்குவது
+? UPI பணம் எப்படி வாங்குவது
+en: Use both cash and UPI:\n• Ask your bank, or a UPI app's business version, for a shop QR code. The basic one is usually free.\n• Open a separate account for the shop. Your bank statement then becomes proof of income.\n• Look for the money in your own app or listen for the sound box. Don't trust the customer's screen, because fake payment screens exist.\n• You never need to enter your PIN to receive money. Anyone who asks for it is cheating you.
+ta: ரொக்கமும் UPI-யும் இரண்டும் வையுங்கள்:\n• உங்கள் வங்கியிலோ UPI ஆப்பின் வணிகப் பதிப்பிலோ கடைக்கான QR கேளுங்கள். அடிப்படை QR பெரும்பாலும் இலவசம்.\n• கடைக்குத் தனிக் கணக்கு வையுங்கள். வங்கி அறிக்கையே வருமானச் சான்றாகும்.\n• வாடிக்கையாளரின் திரையை நம்பாமல், உங்கள் ஆப்பில் பணம் வந்ததா என்று பாருங்கள்.\n• பணம் பெற PIN தேவையில்லை. கேட்பவர் ஏமாற்றுகிறார்.
+
+@bankaccount
+? do I need a separate bank account
+? how to open a current account
+? savings account or current account
+? which bank account for business
+? தனி வங்கிக் கணக்கு வேண்டுமா
+? நடப்புக் கணக்கு எப்படித் தொடங்குவது
+en: Yes, keep shop money separate from home money, even if the shop is small.\n• Many people begin with a second savings account. Banks may ask you to open a current account when business payments become regular.\n• Usual papers: Aadhaar, PAN, a photo, and Udyam or another proof of business for a current account.\n• Ask about the minimum balance and charges first.\n• Pay yourself a fixed amount each month. What stays belongs to the shop.
+ta: ஆம். கடை சிறியதாக இருந்தாலும் கடைப் பணத்தையும் வீட்டுப் பணத்தையும் பிரித்து வையுங்கள்.\n• பலர் இரண்டாவது சேமிப்புக் கணக்குடன் தொடங்குகிறார்கள். வணிகப் பணம் சீராக வந்தால் வங்கி நடப்புக் கணக்கு கேட்கலாம்.\n• வழக்கமான ஆவணங்கள்: ஆதார், PAN, புகைப்படம், நடப்புக் கணக்குக்கு Udyam போன்ற தொழில் சான்று.\n• குறைந்தபட்ச இருப்பையும் கட்டணத்தையும் முதலில் கேளுங்கள்.\n• உங்களுக்கு மாதம் ஒரு நிலையான தொகை எடுத்துக்கொள்ளுங்கள்.
+
+@tax
+? do I have to pay income tax
+? how much tax for small business
+? what is the tax on my shop
+? when to file returns
+? வருமான வரி கட்ட வேண்டுமா
+? வரி எவ்வளவு
+en: Two different taxes matter:\n• GST is on sales, and only after you cross the limit. Say \"register\" to see where you stand.\n• Income tax is on your yearly profit together with your other income. Many very small businesses fall below the limit, but the limits change with each budget.\n\nI won't give a tax figure, because a wrong one could cost you. Keep your daily accounts here and show them once a year to a tax consultant or a Common Service Centre.
+ta: இரண்டு வரிகள் உள்ளன:\n• GST விற்பனை மீது; வரம்பைத் தாண்டினால் மட்டும். உங்கள் நிலையைப் பார்க்க \"பதிவு\" என்று சொல்லுங்கள்.\n• வருமான வரி உங்கள் ஆண்டு லாபம், மற்ற வருமானம் சேர்த்து. மிகச் சிறிய தொழில்கள் பல வரம்புக்குள் வரும்; ஆனால் வரம்பு ஒவ்வொரு பட்ஜெட்டிலும் மாறும்.\n\nதவறான எண் உங்களுக்கு நஷ்டம் தரும் என்பதால் வரித் தொகை சொல்ல மாட்டேன். தினசரி கணக்கை இங்கே எழுதி, ஆண்டுக்கு ஒரு முறை வரி ஆலோசகரிடம் காட்டுங்கள்.
+chips: Check my registrations|என் பதிவுகள்|register
+
+@insurance
+? do I need insurance for my shop
+? what insurance should I take
+? what if there is a fire or theft
+? insurance for small business
+? காப்பீடு அவசியமா
+? கடைக்கு இன்சூரன்ஸ் வேண்டுமா
+en: Cover the loss you could not pay for yourself:\n• Yourself first: ask your bank about PMSBY for accidents and PMJJBY for life cover. Both are low-cost government schemes.\n• Your shop: a shopkeeper's policy can cover fire, theft and flood. Ask what is not covered.\n• Your vehicle: use for business needs commercial cover.\n\nAlso keep one month of expenses aside. That is the insurance you'll use most.
+ta: உங்களால் ஈடுகட்ட முடியாத இழப்புக்குக் காப்பீடு எடுங்கள்:\n• முதலில் உங்களுக்கு: விபத்துக்கு PMSBY, ஆயுளுக்கு PMJJBY பற்றி வங்கியில் கேளுங்கள். இவை குறைந்த கட்டண அரசுத் திட்டங்கள்.\n• கடைக்கு: தீ, திருட்டு, வெள்ளம் ஆகியவற்றுக்குக் கடைக்காரர் பாலிசி உண்டு. எது சேராது என்று கேளுங்கள்.\n• வாகனம்: தொழிலுக்குப் பயன்படுத்தினால் வணிகக் காப்பீடு தேவை.\n\nஒரு மாதச் செலவுக்கான பணத்தையும் தனியாக வையுங்கள்.
+
+@training
+? where can I learn BIZ
+? is there any free training
+? I don't have experience in BIZ
+? I have no skills can I still start
+? which course should I take
+? training centre in salem
+? BIZ எங்கே கற்றுக்கொள்ளலாம்
+? இலவசப் பயிற்சி உள்ளதா
+? எனக்கு அனுபவம் இல்லை
+en: Two free or low-cost places to ask first:\n• RSETI: short residential courses run with banks for rural youth and women.\n• The District Industries Centre and the Tamil Nadu Skill Development Corporation: ask which courses run in Salem now.\n\nThe quickest training is work. Help in a running shop for two weeks, even unpaid. You'll learn the prices, the rush hours and the problems before you risk your own money.
+ta: இலவசமாகவோ குறைந்த செலவிலோ கற்க முதலில் கேட்க வேண்டிய இடங்கள்:\n• RSETI: கிராமப்புற இளைஞர்கள், பெண்களுக்கு வங்கிகளுடன் நடக்கும் குறுகிய பயிற்சி.\n• மாவட்ட தொழில் மையம், தமிழ்நாடு திறன் மேம்பாட்டுக் கழகம்: சேலத்தில் இப்போது நடக்கும் பயிற்சிகளைக் கேளுங்கள்.\n\nவேகமான பயிற்சி வேலைதான். நடக்கும் ஒரு கடையில் இரண்டு வாரம் உதவியாக இருங்கள். உங்கள் பணத்தைப் போடும் முன் விலை, கூட்ட நேரம், பிரச்சனைகள் எல்லாம் தெரியும்.
+chips: Talk to an owner|கடைக்காரருடன் பேச|talk to a mentor
+
+@name
+? suggest a name for my shop
+? what should I call my business
+? how to choose a business name
+? do I need a logo
+? kadaiku per sollunga
+? கடைக்கு என்ன பெயர் வைக்கலாம்
+? நல்ல பெயர் சொல்லுங்கள்
+en: A good shop name is short, easy to say in Tamil, and tells people what you sell. Three patterns that work:\n• Your name + what you sell: \"Meena Tailors\".\n• Your street or area + what you sell: \"Gugai Tiffin\".\n• One Tamil word people already like + what you sell: \"Suvai Snacks\".\n\nSay it on the phone to a friend. If they spell it right the first time, keep it. Check that no nearby shop uses it. Then tell me \"shop name Meena Tailors\" and I'll use it on your pages.
+ta: நல்ல பெயர் சிறியதாக, சொல்ல எளிதாக, என்ன விற்கிறீர்கள் என்று சொல்வதாக இருக்க வேண்டும்:\n• உங்கள் பெயர் + தொழில்: \"மீனா டெய்லர்ஸ்\".\n• பகுதி + தொழில்: \"குகை டிபன்\".\n• பிடித்த தமிழ்ச் சொல் + தொழில்: \"சுவை பலகாரம்\".\n\nஒரு நண்பரிடம் போனில் சொல்லிப் பாருங்கள். அருகில் அதே பெயரில் கடை இல்லை என்று உறுதி செய்யுங்கள். பிறகு \"shop name மீனா டெய்லர்ஸ்\" என்று சொல்லுங்கள்.
+
+@partner
+? should I start with a partner
+? how to share profit with a partner
+? my friend wants to join my business
+? problem with my business partner
+? partnership agreement
+? பார்ட்னருடன் தொழில் செய்யலாமா
+? கூட்டாளியுடன் லாபத்தை எப்படிப் பிரிப்பது
+en: A partner helps when they bring something you lack: skill, time or money. Before you start, write on one page and both sign:\n• How much each person puts in.\n• Who does which work, and for how many hours.\n• A monthly pay for work first, then how the profit is shared.\n• Who can spend, and up to what amount.\n• What happens if one person leaves.\n\nLook at the accounts together every week. If you can't agree on this page as friends, don't open the shop together.
+ta: உங்களிடம் இல்லாத திறமை, நேரம் அல்லது பணம் கொண்டு வந்தால் கூட்டாளி உதவியாக இருப்பார். தொடங்கும் முன் ஒரு தாளில் எழுதி இருவரும் கையெழுத்திடுங்கள்:\n• யார் எவ்வளவு பணம் போடுகிறார்.\n• யார் என்ன வேலை, எத்தனை மணி நேரம்.\n• முதலில் வேலைக்கான மாதச் சம்பளம், பிறகு லாபப் பங்கு.\n• யார் எவ்வளவு வரை செலவு செய்யலாம்.\n• ஒருவர் விலகினால் என்ன செய்வது.\n\nவாரம் ஒரு முறை சேர்ந்து கணக்குப் பாருங்கள்.
+
+@fear
+? I am afraid of failing
+? I am scared to start
+? my family is not supporting me
+? my husband does not agree
+? people will laugh at me
+? I feel like giving up
+? I lost confidence
+? can a woman do this business
+? am I too old to start
+? bayama iruku
+? பயமாக இருக்கிறது
+? குடும்பத்தில் ஒத்துக்கொள்ளவில்லை
+? தோல்வி அடைந்தால் என்ன செய்வது
+? மனம் தளர்ந்துவிட்டது
+en: That feeling is normal, and being careful is a strength. Make the first step so small that failing at it costs little:\n• Decide the most you can lose, and don't go past it.\n• Test for two weeks with paid orders before you rent or borrow.\n• Show your family the numbers, not only the dream. A page of real sales convinces better than words.\n• Talk to one person who has done it, also someone who closed.\n\nIf the worry stays with you day and night, talk to someone you trust. Tele-MANAS, 14416, is a free government helpline.
+ta: இப்படித் தோன்றுவது இயல்பு. கவனமாக இருப்பது ஒரு பலம். முதல் அடியை மிகச் சிறியதாக வையுங்கள்:\n• அதிகபட்சம் எவ்வளவு இழக்கலாம் என்று முடிவு செய்து, அதைத் தாண்டாதீர்கள்.\n• வாடகையோ கடனோ எடுக்கும் முன் இரண்டு வாரம் ஆர்டர் வாங்கிச் சோதியுங்கள்.\n• குடும்பத்திடம் கனவை மட்டும் அல்ல, எண்களைக் காட்டுங்கள்.\n• இதைச் செய்த ஒருவருடன் பேசுங்கள்.\n\nகவலை இரவும் பகலும் தொடர்ந்தால், நம்பும் ஒருவரிடம் பேசுங்கள். டெலி-மானஸ் 14416 இலவச அரசு உதவி எண்.
+chips: Talk to someone who did it|அனுபவசாலியுடன் பேச|talk to a mentor
+
+@time
+? how many hours should I work
+? how to manage business and family
+? can I do this part time
+? can I run a business while studying
+? I have a job can I do business also
+? what time should I open my shop
+? வேலையும் குடும்பமும் எப்படிச் சமாளிப்பது
+? பகுதி நேரமாகச் செய்யலாமா
+? எத்தனை மணிக்குக் கடை திறக்க வேண்டும்
+en: Yes, you can begin part time, and it is safer than leaving a job first.\n• Fix two or three hours a day and tell customers exactly when you are open.\n• Choose work done to order, such as snacks, tailoring, tuition or online work, and not a shop that needs you all day.\n• For opening hours, watch when your customers pass by, and be open then. It may be only morning and evening.\n• Take one day off each week.\n\nMove to full time when three months of profit equal your present income.
+ta: ஆம், பகுதி நேரமாகத் தொடங்கலாம். வேலையை விடுவதை விட இது பாதுகாப்பானது.\n• தினமும் இரண்டு மூன்று மணி நேரம் ஒதுக்கி, திறந்திருக்கும் நேரத்தைத் தெளிவாகச் சொல்லுங்கள்.\n• பலகாரம், தையல், டியூஷன், ஆன்லைன் வேலை போல ஆர்டருக்குச் செய்யும் தொழிலைத் தேர்ந்தெடுங்கள்.\n• வாடிக்கையாளர்கள் எப்போது வருகிறார்கள் என்று பார்த்து, அப்போது திறந்திருங்கள்.\n• வாரம் ஒரு நாள் ஓய்வு எடுங்கள்.\n\nமூன்று மாத லாபம் இப்போதைய வருமானத்துக்குச் சமமானால் முழு நேரமாக மாறுங்கள்.
+
+@season
+? how to prepare for diwali sales
+? business is dull in the rainy season
+? what to do in the off season
+? which month is best to start
+? festival time sales ideas
+? தீபாவளி விற்பனைக்கு எப்படித் தயாராவது
+? மழைக் காலத்தில் வியாபாரம் குறைகிறது
+? எந்த மாதத்தில் தொடங்கலாம்
+en: Every business has busy and quiet months. Plan both:\n• Before a festival: take advance orders three weeks early, buy stock two weeks early, and stop new orders when your hands are full.\n• Don't buy festival stock with a loan you can only repay if everything sells.\n• In the busy month, keep aside money for one quiet month.\n• In quiet months sell something related: hot snacks in the rains, alterations between weddings, a summer class.\n\nA good time to start is four to six weeks before your busy season, so mistakes happen while it is still quiet.
+ta: ஒவ்வொரு தொழிலிலும் கூட்ட மாதமும் மந்த மாதமும் உண்டு:\n• பண்டிகைக்கு முன்: மூன்று வாரம் முன்பே முன்பணத்துடன் ஆர்டர், இரண்டு வாரம் முன்பே சரக்கு. கை நிறைந்ததும் புதிய ஆர்டரை நிறுத்துங்கள்.\n• எல்லாம் விற்றால்தான் அடைக்க முடியும் என்ற கடனில் பண்டிகைச் சரக்கு வாங்காதீர்கள்.\n• கூட்ட மாதத்தில் ஒரு மந்த மாதத்துக்கான பணத்தை ஒதுக்குங்கள்.\n• மந்த மாதத்தில் தொடர்புடைய வேறொன்றை விற்கவும்.\n\nகூட்ட சீசனுக்கு நான்கு முதல் ஆறு வாரம் முன்பு தொடங்குவது நல்லது.
+
+@complaint
+? a customer is angry
+? how to handle customer complaints
+? customer wants money back
+? I got a bad review
+? how to talk to customers
+? வாடிக்கையாளர் புகார் சொல்கிறார்
+? பணத்தைத் திருப்பிக் கேட்கிறார்
+? வாடிக்கையாளரிடம் எப்படிப் பேசுவது
+en: Handle it the same day:\n• Listen until they finish. Don't explain first.\n• Say sorry for the trouble, and repeat the problem in your words.\n• Offer one clear fix: do it again, replace it, or return the money.\n• Write it down. If the same complaint comes three times, the fault is in the work and not in the customer.\n\nFor a bad review, reply once, politely, say what you fixed, and invite them back. Others are reading your reply more than the complaint.
+ta: அன்றே சரி செய்யுங்கள்:\n• அவர் முடிக்கும் வரை கேளுங்கள். முதலில் விளக்கம் சொல்லாதீர்கள்.\n• சிரமத்துக்கு வருத்தம் சொல்லி, பிரச்சனையை உங்கள் வார்த்தையில் திரும்பச் சொல்லுங்கள்.\n• ஒரு தெளிவான தீர்வு: மீண்டும் செய்வது, மாற்றித் தருவது, அல்லது பணம் திருப்புவது.\n• எழுதி வையுங்கள். ஒரே புகார் மூன்று முறை வந்தால் தவறு வேலையில் உள்ளது.\n\nமோசமான மதிப்புரைக்கு ஒரு முறை மரியாதையாகப் பதில் எழுதுங்கள். மற்றவர்கள் உங்கள் பதிலைத்தான் படிக்கிறார்கள்.
+
+@expand
+? when should I open a second shop
+? how to grow my business
+? how to expand
+? should I add more items
+? business is going well what next
+? kadaiya perusaakanum
+? தொழிலை எப்படி வளர்ப்பது
+? இரண்டாவது கடை திறக்கலாமா
+? வியாபாரத்தைப் பெரிதாக்க வேண்டும்
+en: Grow only what already works. You are ready when:\n• You have made a profit for six months in a row.\n• The shop runs for two days without you.\n• You turn customers away because you are full.\n\nCheapest growth first: longer hours, one more item for the same customers, monthly plans, then a helper, then a second shop. A second shop doubles your rent on the first day but not your sales. Record 60 days here and I can make a loan file for the bank.
+ta: ஏற்கனவே நன்றாக நடப்பதை மட்டும் வளருங்கள். தயார் என்பதற்கான அடையாளம்:\n• ஆறு மாதம் தொடர்ந்து லாபம்.\n• நீங்கள் இல்லாமல் இரண்டு நாள் கடை நடக்கிறது.\n• இடம் இல்லாமல் வாடிக்கையாளர்களைத் திருப்பி அனுப்புகிறீர்கள்.\n\nகுறைந்த செலவில் வளர்ச்சி முதலில்: கூடுதல் நேரம், அதே வாடிக்கையாளருக்கு இன்னொரு பொருள், மாதத் திட்டம், பிறகு உதவியாளர், பிறகு இரண்டாவது கடை. 60 நாள் கணக்கு எழுதினால் வங்கிக்குக் கடன் கோப்பு தயாரிப்பேன்.
+chips: My loan file|என் கடன் கோப்பு|loan file
+
+@quality
+? how to keep good quality
+? how to make my product better
+? how to pack my product
+? how to make customers come back
+? how to give good service
+? தரத்தை எப்படிப் பராமரிப்பது
+? வாடிக்கையாளர் மீண்டும் வர என்ன செய்வது
+? பேக்கிங் எப்படிச் செய்வது
+en: People come back for the same good result each time:\n• Write your method down: quantities, timing and steps. Follow it even on busy days.\n• Check one piece in every ten before it goes out.\n• Pack so that it arrives clean and closed, with your name and number on it. Food also needs the date.\n• Remember names and usual orders.\n• Do what you promised, on the day you promised.\n\nAsk one question every week: \"What should I change?\" Then change one thing.
+ta: ஒவ்வொரு முறையும் ஒரே தரம் கிடைத்தால் மக்கள் திரும்ப வருவார்கள்:\n• செய்முறையை எழுதுங்கள்: அளவு, நேரம், படிகள். கூட்ட நாளிலும் அதையே பின்பற்றுங்கள்.\n• பத்தில் ஒன்றைச் சரிபார்த்து அனுப்புங்கள்.\n• சுத்தமாக மூடி, உங்கள் பெயர், எண்ணுடன் பேக் செய்யுங்கள். உணவுக்குத் தேதியும் தேவை.\n• பெயரையும் வழக்கமான ஆர்டரையும் நினைவில் வையுங்கள்.\n• சொன்ன நாளில் சொன்னதைச் செய்யுங்கள்.\n\nவாரம் ஒரு முறை \"எதை மாற்றலாம்?\" என்று கேட்டு, ஒன்றை மாற்றுங்கள்.
+
+@outside
+? I am not from salem
+? do you work in other cities
+? I live in erode can you help
+? my shop is in chennai
+? is this only for salem
+? which cities do you cover
+? சேலம் தவிர வேறு ஊருக்கு உதவுவீர்களா
+? நான் வேறு ஊரில் இருக்கிறேன்
+en: The area scores, rents and stories here are only for Salem, so I can't compare places in another town. The rest still works anywhere in Tamil Nadu: the daily target, loans, registration, accounts and general advice. Choose \"Not decided\" when I ask for your area, and use your own rent by saying \"my rent is 4000\".
+ta: பகுதி மதிப்பெண், வாடகை, அனுபவங்கள் சேலத்துக்கு மட்டும். வேறு ஊர்களை ஒப்பிட முடியாது. ஆனால் தினசரி இலக்கு, கடன், பதிவு, கணக்கு, பொது ஆலோசனை தமிழ்நாடு முழுவதும் பயன்படும். பகுதி கேட்கும்போது \"முடிவு செய்யவில்லை\" என்று சொல்லுங்கள். உங்கள் வாடகையை \"என் வாடகை 4000\" என்று சொல்லுங்கள்.
+
+@terms
+? what is break even
+? what is profit margin
+? meaning of working capital
+? what does turnover mean
+? what is a subsidy
+? what is an SHG
+? what is udyam
+? what is mudra
+? what does EMI mean
+? difference between profit and sales
+? break even na enna
+? முத்ரா என்றால் என்ன
+? லாப வரம்பு என்றால் என்ன
+? மானியம் என்றால் என்ன
+
+@about
+? who are you
+? what can you do
+? are you a robot
+? how do you work
+? are these stories real
+? where do you get your data
+? can I trust you
+? is this free
+? who made you
+? is this AI
+? nee yaaru
+? நீங்கள் யார்
+? உங்களால் என்ன செய்ய முடியும்
+? இந்த அனுபவங்கள் உண்மையா
+? இது இலவசமா
+en: I'm Anubhav, a computer program that helps first-time founders in Salem. I can check an idea, compare areas, explain loans and registration, keep daily accounts, and answer everyday business questions in Tamil or English.\n\nHow far to trust me: the map places are real, and scheme rules were checked on the date shown with them. The owners' stories are samples invented to test this app, and starting figures for new businesses are rough estimates. Use your own numbers and check with the bank or office before you pay anything. Using me is free.
+ta: நான் அனுபவ். சேலத்தில் முதல் முறை தொழில் தொடங்குபவர்களுக்கு உதவும் கணினி நிரல். யோசனையைச் சரிபார்க்க, பகுதிகளை ஒப்பிட, கடன், பதிவு பற்றி விளக்க, தினசரி கணக்கு எழுத, தொழில் கேள்விகளுக்குப் பதில் சொல்ல முடியும்.\n\nஎவ்வளவு நம்பலாம்: வரைபட இடங்கள் உண்மை. திட்ட விதிகள் அவற்றுடன் காட்டிய தேதியில் பார்க்கப்பட்டன. கடைக்காரர்களின் அனுபவங்கள் சோதனைக்காக உருவாக்கப்பட்டவை. புதிய தொழில்களின் தொடக்க எண்கள் தோராயமானவை. பணம் கொடுக்கும் முன் வங்கியிலோ அலுவலகத்திலோ உறுதி செய்யுங்கள். என்னைப் பயன்படுத்துவது இலவசம்.
+
+@privacy
+? is my data safe
+? who can see my accounts
+? do you share my information
+? will you sell my data
+? is this private
+? என் தகவல் பாதுகாப்பாக உள்ளதா
+? என் கணக்கை யார் பார்க்க முடியும்
+en: Your profile, chat and accounts are kept in this app's own database and are not shown to other founders. A story you share is read by the team first, and your name is not published. Never type your Aadhaar, bank or card number here, because I don't need them. To erase everything, say \"delete my data\".
+ta: உங்கள் விவரம், உரையாடல், கணக்கு இந்த ஆப்பின் சொந்தத் தரவுத்தளத்தில் உள்ளன. மற்றவர்களுக்குக் காட்டப்படாது. நீங்கள் பகிரும் அனுபவத்தைக் குழு முதலில் படிக்கும்; பெயர் வெளியிடப்படாது. ஆதார், வங்கி, கார்டு எண்ணை இங்கே எழுதாதீர்கள். எல்லாவற்றையும் அழிக்க \"delete my data\" என்று சொல்லுங்கள்.
+
+@hello
+? hi
+? hello
+? good morning
+? vanakkam
+? how are you
+? hey anubhav
+? வணக்கம்
+? எப்படி இருக்கிறீர்கள்
+? காலை வணக்கம்
+en: Vanakkam! I'm ready. Ask me about a business, a place, money, registration, or a problem in your shop.
+ta: வணக்கம்! தயாராக இருக்கிறேன். தொழில், இடம், பணம், பதிவு, அல்லது கடையில் உள்ள பிரச்சனை பற்றிக் கேளுங்கள்.
+
+@thanks
+? thank you
+? thanks a lot
+? ok good
+? super
+? nice
+? that is helpful
+? bye
+? nandri
+? நன்றி
+? சரி
+? நல்லது
+? அருமை
+en: You're welcome. Come back any evening and tell me the day's sales, or ask the next question.
+ta: மகிழ்ச்சி. மாலையில் இன்றைய விற்பனையைச் சொல்லுங்கள், அல்லது அடுத்த கேள்வியைக் கேளுங்கள்.
+
+@other
+? who won the cricket match
+? what is the weather today
+? tell me a joke
+? who is the prime minister
+? sing a song
+? what is the capital of france
+? solve this maths homework
+? which movie is good
+? my head is aching
+? how to cook sambar
+? who is your favourite actor
+? what is the time now
+? translate this sentence
+? how to lose weight
+? love advice
+? today gold rate
+? train timing to chennai
+? write a poem
+? இன்று வானிலை எப்படி
+? ஒரு நகைச்சுவை சொல்
+? கிரிக்கெட்டில் யார் வென்றார்கள்
+? நல்ல சினிமா சொல்லு
+? முதலமைச்சர் யார்
+
+# ---- more ways of asking, added later. Same topics as above.
+@which
+? pick a business for a first timer
+? something simple I can begin with 20000
+? which trade suits me
+? what should I sell
+? enakku oru business idea kudunga
+? எனக்கு எந்த வேலை பொருந்தும்
+? சின்ன தொழில் யோசனை வேண்டும்
+@home
+? I must stay home with my kids, how can I earn
+? earning from my kitchen
+? வீட்டில் இருந்து சம்பாதிக்க வேண்டும்
+@list
+? show the full list of shops you support
+? what types of business can you help me with
+? enna enna business iruku
+@start
+? BIZ epdi arambikkalam
+? BIZ thodanga enna pannanum
+? I am a beginner tell me the first step
+? walk me through opening BIZ
+? set up BIZ step by step
+? BIZ ஆரம்பிக்க வழிமுறை
+@idea
+? I am thinking about BIZ
+? will people buy from my BIZ
+? can BIZ survive in AREA
+? is there demand for BIZ
+? BIZ odumaa
+? BIZ வைக்கலாமா
+? BIZ ஓடுமா
+@earn
+? what does a BIZ owner make monthly
+? salary from BIZ
+? BIZ la maasam evlo kidaikum
+? BIZ வைத்தால் மாதம் என்ன கிடைக்கும்
+@money
+? cost to set up BIZ
+? budget for BIZ
+? I need funds to begin
+? who gives loans to new shops
+? BIZ செலவு எவ்வளவு ஆகும்
+? லோன் கிடைக்குமா
+@buy
+? shopping list for BIZ
+? which equipment first
+? BIZ ku enna enna vaanganum
+? BIZ வைக்க என்னென்ன சாமான் வேண்டும்
+@risk
+? common problems in BIZ
+? why do people lose money in BIZ
+? BIZ தொழிலில் நஷ்டம் ஏன் வருகிறது
+@place
+? where do students gather in salem
+? which street gets the most crowd
+? find me a good spot for BIZ
+? enga BIZ vecha nalla irukum
+? எந்த இடத்தில் BIZ வைக்கலாம்
+@register
+? is a licence needed for BIZ
+? which certificates should I get
+? legal permission for a shop
+? GST number edukkanuma
+? லைசென்ஸ் வேண்டுமா
+? சான்றிதழ் என்னென்ன எடுக்க வேண்டும்
+@compare
+? BIZ vs BIZ
+? BIZ versus BIZ profit
+? between BIZ and BIZ which should I pick
+? BIZ nallatha BIZ nallatha
+? BIZ நல்லதா BIZ நல்லதா
+@pricing
+? what rate should I keep for my product
+? how much should I charge for one piece
+? should I offer 20 percent off
+? people bargain with me every time
+? enna rate podalam
+? என்ன ரேட் போடலாம்
+? பேரம் பேசுகிறார்கள்
+@customers
+? how do I make my shop known
+? bring more people to my shop
+? how to spread the word
+? aal varala enna panrathu
+? கடையை எப்படிப் பிரபலமாக்குவது
+? ஆட்கள் வர என்ன வழி
+@lowsales
+? nobody bought anything today
+? my income is going down
+? shop is empty all day
+? viyabaram dull ah iruku
+? விற்பனை இல்லை
+? கடை ஓடவில்லை
+@rivals
+? the shop opposite copies me
+? online shops are killing my business
+? another shop like mine started nearby
+? எதிரில் ஒரு கடை போட்டுவிட்டார்கள்
+@credit
+? customer owes me money
+? they take things and don't pay
+? regular customers keep a tab
+? வாங்கியவர்கள் காசு கொடுக்கவில்லை
+? கடன் பாக்கி நிறைய இருக்கிறது
+@rent
+? building owner is demanding a bigger advance
+? is 5000 rent too much for me
+? shop agreement what to write
+? vaadagai yethuranga
+@workers
+? I can't do all the work alone
+? how much to pay a helper per day
+? where to find good workers
+? aal kidaikala velaikku
+? வேலையாள் கிடைக்கவில்லை
+@suppliers
+? where do I buy goods in bulk
+? from whom should I purchase stock
+? cheap raw material for BIZ
+? சரக்கு எங்கே வாங்குவது
+@waste
+? items are getting spoiled
+? too much stock is left
+? spending is more than I planned
+? how to save money in my shop
+? மீந்து போகிறது என்ன செய்வது
+@refused
+? they rejected my application at the bank
+? no documents for loan security
+? bank officer is making me come again and again
+? வங்கியில் கடன் கொடுக்க மறுக்கிறார்கள்
+@fraud
+? he wants 5000 as processing fee before the loan
+? got an sms about an instant loan
+? somebody asked for my otp
+? லோன் வாங்கித் தருகிறேன் என்று முன்பணம் கேட்கிறார்
+@moneylender
+? weekly collection finance loan
+? a private lender offers cash today
+? meter vatti
+? தண்டல் வாங்கலாமா
+@online
+? sell my products on the internet
+? insta page la vikkalama
+? how to register on a food delivery app
+? வாட்ஸ்அப்பில் எப்படி விற்பது
+@upi
+? put a scanner in my shop
+? set up google pay for business
+? phonepe QR eppadi vaanguvathu
+? ஸ்கேனர் வாங்க என்ன செய்ய வேண்டும்
+@training
+? I have never done this before
+? teach me the skill
+? where can I get trained in BIZ
+? enaku anubavam illa
+? எங்கே பயிற்சி கிடைக்கும்
+@name
+? I need a brand name
+? give a nice name for BIZ
+? BIZ ku oru peyar sollunga
+@partner
+? me and my friend are starting together how to divide money
+? is it good to do business with relatives
+? நண்பருடன் சேர்ந்து தொடங்கலாமா
+@fear
+? suppose it fails what happens to me
+? my wife is not agreeing
+? I am worried about losing my savings
+? வீட்டில் வேண்டாம் என்கிறார்கள்
+@time
+? I am a student can I start a business
+? only free after 6 pm
+? leave my job or not
+? வேலை பார்த்துக்கொண்டே தொழில் செய்யலாமா
+@season
+? how much stock for deepavali
+? what to do in summer when sales drop
+? pongal ku enna vikkalam
+@complaint
+? customer says my product is bad
+? someone wants a refund
+? வாடிக்கையாளர் கோபமாக இருக்கிறார்
+@expand
+? I want one more branch
+? ready to go bigger
+? இன்னொரு கிளை திறக்கலாமா
+@quality
+? why do customers not come a second time
+? packaging ideas for my product
+@outside
+? I am from coimbatore
+? does this work in a village
+? naan namakkal la iruken
+@terms
+? what is GST
+? explain break even
+? what is a cibil score
+? margin na enna
+? உத்யம் என்றால் என்ன
+@about
+? are you a real person
+? is someone typing these replies
+? how did you get these stories
+? were these shop owners really interviewed
+@hello
+? good afternoon
+? hai
+? vanakkam anubhav
+@thanks
+? thanks for the help
+? very useful
+? ok bye
+@other
+? what will the weather be tomorrow
+? how do I fix my phone screen lock
+? who is virat kohli
+? recommend a restaurant for dinner
+? explain photosynthesis
+? help me with my exam syllabus
+? நாளை வானிலை எப்படி இருக்கும்
+? பாட்டு பாடு
+@insurance
+? cover for my shop against accidents
+? என் கடை எரிந்தால் என்ன ஆகும்
+@bankaccount
+? should shop money go in my personal account
+@tax
+? do small shops file income tax
+@emi
+? instalment for NUM over two years
+? NUM vaangina maasa thavanai evlo
+@week
+? how did my shop do these seven days
+? total sales so far
+@report
+? the bank wants a written plan
+? project report eppadi ready panrathu
+
+# ---- friendly talk
+@friend
+? can we be friends
+? can we be as frnds
+? will you be my friend
+? be my friend
+? do you like me
+? I like you
+? you are my best friend
+? are you my friend
+? frnds ah irukalama
+? nanbargal aagalama
+? நண்பர்களாக இருக்கலாமா
+? என் நண்பனாக இருப்பாயா
+? உன்னை எனக்குப் பிடிக்கும்
+en: Yes, happily! I'm a computer program, so think of me as a friend who never gets tired of questions. Tell me about your day, your worries, or the shop you dream of.\n\nWhat's on your mind?
+ta: கண்டிப்பாக, மகிழ்ச்சியுடன்! நான் ஒரு கணினி நிரல். கேள்விகளால் ஒருபோதும் சோர்ந்து போகாத நண்பன் என்று நினைத்துக்கொள்ளுங்கள். உங்கள் நாள், கவலை, கனவுக் கடை எதுவானாலும் சொல்லுங்கள்.\n\nஇப்போது என்ன நினைக்கிறீர்கள்?

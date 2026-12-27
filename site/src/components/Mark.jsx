@@ -1,0 +1,3 @@
+// The Anubhav mark: a speech bubble (conversation) under a shop awning (experience), with three rising bars inside (growth).
+export const Mark = ({ light }) => <svg className="mark-a" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 15h34v18a7 7 0 0 1-7 7H22l-9 7v-7a6 6 0 0 1-6-6z" fill={light ? "#faf7fc" : "#3d1a57"} />
+  <path d="M15 29h5v5h-5zM22 25.500h5V34h-5zM29 22h5v12h-5z" fill={light ? "#6a3594" : "#ffbe3d"} /><path d="M6 4h36l4 11v1a5 5 0 0 1-8.800 3.200A5 5 0 0 1 28.400 19a5 5 0 0 1-8.800 0 5 5 0 0 1-8.800.2A5 5 0 0 1 2 16v-1z" fill="#ef5b7b" /><path d="M14.400 4h7L19.600 16a5 5 0 0 1-8.800 3.200V15zM26.600 4h7l3.600 11v4.200A5 5 0 0 1 28.400 16z" fill={light ? "#3d1a57" : "#faf7fc"} opacity={light ? 0.28 : 1} /></svg>;

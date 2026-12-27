@@ -1,0 +1,13 @@
+{"checked": "2026-12-22", "note": "Rules change. Confirm with the bank or office before applying.",
+ "schemes": [
+ {"id":"mudra","name":"PM MUDRA loan","url":"https://www.myscheme.gov.in/schemes/pmmy"},
+ {"id":"pmegp","name":"PMEGP (loan + subsidy)","url":"https://myscheme.gov.in/schemes/pmegp"},
+ {"id":"standup","name":"Stand-Up India","url":"https://www.ibef.org/news/cabinet-approves-continuation-of-stand-up-india-scheme"},
+ {"id":"twees","name":"TWEES (Tamil Nadu women entrepreneurs)","url":"https://www.msmeonline.tn.gov.in/"},
+ {"id":"uyegp","name":"UYEGP (Tamil Nadu)","url":"https://www.myscheme.gov.in/schemes/uyegp"},
+ {"id":"shg","name":"SHG bank loan","url":"https://nrlm.gov.in/"}],
+ "registration": {
+  "udyam":"https://udyamregistration.gov.in/",
+  "fssai":"https://foscos.fssai.gov.in/",
+  "fssai_rule":"https://fssai.gov.in/upload/uploadfiles/files/Press%20Release_FSSAI%20Reforms_130326.pdf",
+  "gst":"https://www.gst.gov.in/"}}

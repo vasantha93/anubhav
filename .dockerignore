@@ -1,0 +1,8 @@
+.venv
+**/__pycache__
+.pytest_cache
+data/anubhav.*
+data/llm
+data/model
+site/node_modules
+anubhav/dist

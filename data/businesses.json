@@ -1,0 +1,2290 @@
+{
+ "note": "Rough planning figures for a prototype, not survey data.",
+ "kinds": {
+  "food": {
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "test": [
+    "Before paying rent, sell 20 paid samples near one office, hostel or street this week and take orders for the next 5 days.",
+    "வாடகை கொடுக்கும் முன், இந்த வாரம் ஒரு அலுவலகம், விடுதி அல்லது தெருவில் 20 பேருக்கு விற்று, அடுத்த 5 நாட்களுக்கு ஆர்டர் வாங்குங்கள்."
+   ]
+  },
+  "retail": {
+   "demand": {
+    "schools": 2,
+    "markets": 3,
+    "hospitals": 1,
+    "offices": 1,
+    "bus_stations": 2,
+    "clothes_shops": 1
+   },
+   "rivals": "",
+   "test": [
+    "Before paying rent, stand on that street for one day, count the buyers, and sell a small stock from a table or by WhatsApp for one week.",
+    "வாடகை கொடுக்கும் முன், அந்தத் தெருவில் ஒரு நாள் நின்று வாங்குபவர்களை எண்ணுங்கள். ஒரு வாரம் சிறு சரக்கை மேசையில் அல்லது வாட்ஸ்அப்பில் விற்றுப் பாருங்கள்."
+   ]
+  },
+  "beauty": {
+   "demand": {
+    "colleges": 3,
+    "offices": 2,
+    "schools": 1,
+    "clothes_shops": 2
+   },
+   "rivals": "",
+   "test": [
+    "Before paying rent, serve 10 paying customers at their homes and ask each one if they would come again.",
+    "வாடகை கொடுக்கும் முன், 10 பேருக்கு அவர்கள் வீட்டிலேயே பணம் வாங்கிச் சேவை செய்து, மீண்டும் வருவார்களா என்று கேளுங்கள்."
+   ]
+  },
+  "repair": {
+   "demand": {
+    "offices": 2,
+    "colleges": 2,
+    "bus_stations": 2,
+    "hospitals": 1
+   },
+   "rivals": "phone_shops",
+   "test": [
+    "Before paying rent, do 10 paid jobs from a borrowed counter or at the customer's place, and buy parts in cash only.",
+    "வாடகை கொடுக்கும் முன், வேறொருவர் கடையிலோ வாடிக்கையாளர் இடத்திலோ 10 வேலைகளைப் பணம் வாங்கிச் செய்யுங்கள். பாகங்களை ரொக்கத்தில் மட்டும் வாங்குங்கள்."
+   ]
+  },
+  "service": {
+   "demand": {
+    "offices": 3,
+    "hospitals": 2,
+    "hostels": 2,
+    "bus_stations": 2
+   },
+   "rivals": "",
+   "test": [
+    "Before buying anything big, get 5 regular customers to say yes and take one week's payment first.",
+    "பெரிய செலவு செய்யும் முன், 5 நிரந்தர வாடிக்கையாளர்களைச் சம்மதிக்க வைத்து, ஒரு வாரப் பணத்தை முதலில் வாங்குங்கள்."
+   ]
+  },
+  "office": {
+   "demand": {
+    "colleges": 3,
+    "schools": 2,
+    "offices": 3
+   },
+   "rivals": "",
+   "test": [
+    "Before buying equipment, rent or borrow it, finish 3 paid jobs and keep the photos to show the next customer.",
+    "கருவிகள் வாங்கும் முன், வாடகைக்கு எடுத்து 3 வேலைகளைப் பணம் வாங்கி முடியுங்கள். அடுத்தவருக்குக் காட்டப் படங்களை வையுங்கள்."
+   ]
+  },
+  "teach": {
+   "demand": {
+    "schools": 4,
+    "colleges": 2,
+    "offices": 1
+   },
+   "rivals": "",
+   "test": [
+    "Before paying rent, run one free trial week at home and start only if 5 families pay for the next month.",
+    "வாடகை கொடுக்கும் முன், வீட்டில் ஒரு வாரம் இலவசமாக நடத்துங்கள். 5 குடும்பங்கள் அடுத்த மாதத்துக்குப் பணம் கட்டினால் தொடங்குங்கள்."
+   ]
+  },
+  "make": {
+   "demand": {
+    "schools": 2,
+    "clothes_shops": 2,
+    "markets": 3,
+    "colleges": 1
+   },
+   "rivals": "tailors",
+   "test": [
+    "Before paying rent, make 5 paid orders from home and note the hours and material each one takes.",
+    "வாடகை கொடுக்கும் முன், வீட்டிலிருந்தே பணம் வாங்கி 5 ஆர்டர் முடித்து, ஒவ்வொன்றுக்கும் ஆகும் நேரத்தையும் பொருளையும் எழுதுங்கள்."
+   ]
+  },
+  "farm": {
+   "demand": {
+    "markets": 3,
+    "hostels": 2,
+    "hospitals": 1,
+    "colleges": 1
+   },
+   "rivals": "",
+   "test": [
+    "Before buying animals or seed, visit one working farm for 3 days and get two buyers to agree on a price.",
+    "கால்நடை அல்லது விதை வாங்கும் முன், நடக்கும் ஒரு பண்ணையில் 3 நாள் இருந்து பாருங்கள். இரண்டு வாங்குபவர்களிடம் விலை பேசி முடியுங்கள்."
+   ]
+  },
+  "other": {
+   "demand": {
+    "offices": 1,
+    "colleges": 1,
+    "markets": 1,
+    "schools": 1
+   },
+   "rivals": "",
+   "test": [
+    "Before spending on rent, find 5 people who will pay you this week. If you can't find 5, change the offer first.",
+    "வாடகைக்குச் செலவு செய்யும் முன், இந்த வாரமே பணம் தரும் 5 பேரைக் கண்டுபிடியுங்கள். கிடைக்காவிட்டால் முதலில் திட்டத்தை மாற்றுங்கள்."
+   ]
+  }
+ },
+ "businesses": [
+  {
+   "id": "tiffin",
+   "en": "tiffin service",
+   "ta": "டிபன் கடை",
+   "kind": "food",
+   "one": [
+    "meal",
+    "சாப்பாடு"
+   ],
+   "capital": 35000,
+   "rent_start": 4500,
+   "price": 60,
+   "unit_cost": 40,
+   "orders_per_day": 50,
+   "home": true,
+   "words": [
+    "tiffin",
+    "mess",
+    "meal",
+    "idli",
+    "dosa",
+    "food",
+    "catering",
+    "cooking",
+    "canteen",
+    "hotel",
+    "restaurant",
+    "டிபன்",
+    "டிஃபன்",
+    "சாப்பாடு",
+    "உணவு",
+    "இட்லி",
+    "தோசை",
+    "மெஸ்",
+    "சமையல்",
+    "ஹோட்டல்"
+   ],
+   "buy": [
+    "a stove, a gas cylinder, vessels, a grinder and carriers",
+    "அடுப்பு, கேஸ், பாத்திரங்கள், கிரைண்டர், கேரியர்கள்"
+   ],
+   "watch": [
+    "cooking more than you have orders for",
+    "ஆர்டரை விட அதிகமாகச் சமைப்பது"
+   ],
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "permit": null
+  },
+  {
+   "id": "tailoring",
+   "en": "tailoring",
+   "ta": "தையல் தொழில்",
+   "kind": "make",
+   "one": [
+    "piece",
+    "உருப்படி"
+   ],
+   "capital": 40000,
+   "rent_start": 3500,
+   "price": 200,
+   "unit_cost": 75,
+   "orders_per_day": 6,
+   "home": true,
+   "words": [
+    "tailor",
+    "stitch",
+    "blouse",
+    "sewing",
+    "boutique",
+    "தையல்",
+    "டெய்லர்",
+    "பிளவுஸ்",
+    "துணி தை"
+   ],
+   "buy": [
+    "a sewing machine, an iron, scissors, a cutting table and thread",
+    "தையல் இயந்திரம், இஸ்திரி பெட்டி, கத்தரிக்கோல், வெட்டும் மேசை, நூல்"
+   ],
+   "watch": [
+    "promising dates you can't keep before festivals",
+    "பண்டிகைக்கு முன் காப்பாற்ற முடியாத தேதி சொல்வது"
+   ],
+   "demand": {
+    "schools": 2,
+    "clothes_shops": 2,
+    "markets": 3,
+    "colleges": 1
+   },
+   "rivals": "tailors",
+   "permit": null
+  },
+  {
+   "id": "mobile repair",
+   "en": "mobile repair",
+   "ta": "மொபைல் ரிப்பேர்",
+   "kind": "repair",
+   "one": [
+    "repair",
+    "ரிப்பேர்"
+   ],
+   "capital": 50000,
+   "rent_start": 4500,
+   "price": 400,
+   "unit_cost": 200,
+   "orders_per_day": 6,
+   "home": false,
+   "words": [
+    "mobile repair",
+    "phone repair",
+    "mobile shop",
+    "phone shop",
+    "cell phone",
+    "mobile service",
+    "மொபைல்",
+    "செல்போன்"
+   ],
+   "buy": [
+    "a repair station, a tool kit, a magnifier, testing cables and common spare parts",
+    "ரிப்பேர் மேசை, கருவிகள், பூதக்கண்ணாடி, சோதனைக் கேபிள்கள், பொதுவான உதிரி பாகங்கள்"
+   ],
+   "watch": [
+    "money stuck in parts that don't sell",
+    "விற்காத உதிரி பாகங்களில் பணம் முடங்குவது"
+   ],
+   "demand": {
+    "phone_shops": 1,
+    "colleges": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "phone_shops",
+   "permit": null
+  },
+  {
+   "id": "bakery",
+   "en": "bakery",
+   "ta": "பேக்கரி",
+   "kind": "food",
+   "one": [
+    "order",
+    "ஆர்டர்"
+   ],
+   "capital": 120000,
+   "rent_start": 8000,
+   "price": 80,
+   "unit_cost": 45,
+   "orders_per_day": 60,
+   "home": true,
+   "words": [
+    "bakery",
+    "cake",
+    "baking",
+    "bake",
+    "biscuit",
+    "cookie",
+    "puff",
+    "பேக்கரி",
+    "கேக்",
+    "பிஸ்கட்"
+   ],
+   "buy": [
+    "an oven, a mixer, trays, a cold display and packing boxes",
+    "ஓவன், மிக்சர், தட்டுகள், குளிர் காட்சிப் பெட்டி, பேக்கிங் பெட்டிகள்"
+   ],
+   "watch": [
+    "unsold cream items at night",
+    "இரவில் மீந்துபோகும் கிரீம் வகைகள்"
+   ],
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "permit": null
+  },
+  {
+   "id": "tea stall",
+   "en": "tea stall",
+   "ta": "டீ கடை",
+   "kind": "food",
+   "one": [
+    "cup",
+    "கப்"
+   ],
+   "capital": 25000,
+   "rent_start": 3000,
+   "price": 12,
+   "unit_cost": 6,
+   "orders_per_day": 200,
+   "home": false,
+   "words": [
+    "tea stall",
+    "tea shop",
+    "tea kadai",
+    "coffee shop",
+    "cafe",
+    "tea",
+    "டீ கடை",
+    "டீக்கடை",
+    "தேநீர்",
+    "காபி கடை"
+   ],
+   "buy": [
+    "a stove, a boiler, glasses, a counter and a milk supply",
+    "அடுப்பு, பாய்லர், கிளாஸ், மேசை, பால் ஏற்பாடு"
+   ],
+   "watch": [
+    "milk price rises and regulars who pay later",
+    "பால் விலை உயர்வு, பிறகு பணம் தருவதாகச் சொல்பவர்கள்"
+   ],
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "permit": null
+  },
+  {
+   "id": "juice shop",
+   "en": "juice shop",
+   "ta": "ஜூஸ் கடை",
+   "kind": "food",
+   "one": [
+    "glass",
+    "கிளாஸ்"
+   ],
+   "capital": 45000,
+   "rent_start": 5000,
+   "price": 40,
+   "unit_cost": 20,
+   "orders_per_day": 60,
+   "home": false,
+   "words": [
+    "juice",
+    "milkshake",
+    "fruit shop",
+    "fruit stall",
+    "ice cream",
+    "ஜூஸ்",
+    "பழக்கடை",
+    "பழ கடை",
+    "ஐஸ்கிரீம்"
+   ],
+   "buy": [
+    "a juicer, a mixer, a fridge, glasses and a fruit rack",
+    "ஜூஸர், மிக்சர், ஃப்ரிட்ஜ், கிளாஸ், பழ அலமாரி"
+   ],
+   "watch": [
+    "rainy months and fruit that spoils",
+    "மழைக் காலம், அழுகும் பழங்கள்"
+   ],
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "permit": null
+  },
+  {
+   "id": "biryani stall",
+   "en": "biryani stall",
+   "ta": "பிரியாணி கடை",
+   "kind": "food",
+   "one": [
+    "plate",
+    "பிளேட்"
+   ],
+   "capital": 60000,
+   "rent_start": 6000,
+   "price": 120,
+   "unit_cost": 80,
+   "orders_per_day": 40,
+   "home": true,
+   "words": [
+    "biryani",
+    "biriyani",
+    "briyani",
+    "fried rice",
+    "fast food",
+    "parotta",
+    "பிரியாணி",
+    "பரோட்டா",
+    "ஃபாஸ்ட் ஃபுட்"
+   ],
+   "buy": [
+    "large vessels, a stove, a counter, parcels boxes and a cool box",
+    "பெரிய பாத்திரங்கள், அடுப்பு, மேசை, பார்சல் பெட்டி, ஐஸ் பெட்டி"
+   ],
+   "watch": [
+    "meat price rises and leftovers on weekdays",
+    "இறைச்சி விலை உயர்வு, வார நாட்களில் மீதி"
+   ],
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "permit": null
+  },
+  {
+   "id": "snacks",
+   "en": "snacks making",
+   "ta": "பலகாரத் தொழில்",
+   "kind": "food",
+   "one": [
+    "packet",
+    "பாக்கெட்"
+   ],
+   "capital": 20000,
+   "rent_start": 2500,
+   "price": 40,
+   "unit_cost": 25,
+   "orders_per_day": 50,
+   "home": true,
+   "words": [
+    "snack",
+    "murukku",
+    "chips",
+    "savouries",
+    "savory",
+    "sweet shop",
+    "sweets",
+    "mixture",
+    "bajji",
+    "bonda",
+    "பலகாரம்",
+    "முறுக்கு",
+    "சிப்ஸ்",
+    "மிக்சர்",
+    "ஸ்வீட்",
+    "பஜ்ஜி",
+    "காரம்"
+   ],
+   "buy": [
+    "a deep pan, a stove, a press, a weighing scale and a packet sealer",
+    "வாணலி, அடுப்பு, முறுக்கு அச்சு, தராசு, பாக்கெட் சீலர்"
+   ],
+   "watch": [
+    "oil price rises and shops that return unsold packets",
+    "எண்ணெய் விலை உயர்வு, கடைகள் திருப்பித் தரும் பாக்கெட்டுகள்"
+   ],
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "permit": null
+  },
+  {
+   "id": "pickle and masala",
+   "en": "pickle and masala making",
+   "ta": "ஊறுகாய், மசாலா தொழில்",
+   "kind": "food",
+   "one": [
+    "packet",
+    "பாக்கெட்"
+   ],
+   "capital": 18000,
+   "rent_start": 2000,
+   "price": 80,
+   "unit_cost": 45,
+   "orders_per_day": 20,
+   "home": true,
+   "words": [
+    "pickle",
+    "masala",
+    "spice powder",
+    "podi",
+    "papad",
+    "appalam",
+    "health mix",
+    "ஊறுகாய்",
+    "மசாலா",
+    "பொடி",
+    "அப்பளம்",
+    "சத்துமாவு"
+   ],
+   "buy": [
+    "jars, a mixer grinder, a weighing scale, labels and a sealer",
+    "பாட்டில்கள், மிக்சி, தராசு, லேபிள், சீலர்"
+   ],
+   "watch": [
+    "weak seals and missing dates on labels",
+    "சரியாக மூடாத பாக்கெட், லேபிளில் தேதி இல்லாதது"
+   ],
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "permit": null
+  },
+  {
+   "id": "idli batter",
+   "en": "idli batter making",
+   "ta": "இட்லி மாவு தொழில்",
+   "kind": "food",
+   "one": [
+    "packet",
+    "பாக்கெட்"
+   ],
+   "capital": 30000,
+   "rent_start": 2500,
+   "price": 45,
+   "unit_cost": 28,
+   "orders_per_day": 60,
+   "home": true,
+   "words": [
+    "idli batter",
+    "dosa batter",
+    "batter",
+    "maavu",
+    "dosa mavu",
+    "இட்லி மாவு",
+    "தோசை மாவு",
+    "மாவு"
+   ],
+   "buy": [
+    "a wet grinder, a fridge, packing covers and a scale",
+    "வெட் கிரைண்டர், ஃப்ரிட்ஜ், பேக்கிங் கவர், தராசு"
+   ],
+   "watch": [
+    "batter that sours in summer",
+    "கோடையில் புளித்துப்போகும் மாவு"
+   ],
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "permit": null
+  },
+  {
+   "id": "chicken shop",
+   "en": "chicken and fish shop",
+   "ta": "சிக்கன், மீன் கடை",
+   "kind": "food",
+   "one": [
+    "order",
+    "ஆர்டர்"
+   ],
+   "capital": 50000,
+   "rent_start": 5000,
+   "price": 240,
+   "unit_cost": 195,
+   "orders_per_day": 35,
+   "home": false,
+   "words": [
+    "chicken shop",
+    "chicken stall",
+    "mutton",
+    "fish shop",
+    "fish stall",
+    "meat shop",
+    "meat",
+    "சிக்கன் கடை",
+    "கோழிக்கறி",
+    "மீன் கடை",
+    "இறைச்சி",
+    "கறிக்கடை"
+   ],
+   "buy": [
+    "a counter, knives, a scale, a freezer and a clean water line",
+    "மேசை, கத்திகள், தராசு, ஃப்ரீசர், சுத்தமான தண்ணீர் வசதி"
+   ],
+   "watch": [
+    "daily rate changes and slow days in fasting months",
+    "தினசரி விலை மாற்றம், விரத மாதங்களில் குறையும் விற்பனை"
+   ],
+   "demand": {
+    "colleges": 3,
+    "hostels": 3,
+    "hospitals": 2,
+    "offices": 1,
+    "bus_stations": 2
+   },
+   "rivals": "food_places",
+   "permit": null
+  },
+  {
+   "id": "grocery",
+   "en": "grocery shop",
+   "ta": "மளிகைக் கடை",
+   "kind": "retail",
+   "one": [
+    "bill",
+    "பில்"
+   ],
+   "capital": 150000,
+   "rent_start": 5000,
+   "price": 150,
+   "unit_cost": 130,
+   "orders_per_day": 60,
+   "home": false,
+   "words": [
+    "grocery",
+    "groceries",
+    "provision",
+    "kirana",
+    "maligai",
+    "supermarket",
+    "department store",
+    "general store",
+    "rice shop",
+    "மளிகை",
+    "சூப்பர் மார்க்கெட்",
+    "அரிசி கடை"
+   ],
+   "buy": [
+    "racks, a scale, a fridge, a billing book and first stock",
+    "அலமாரிகள், தராசு, ஃப்ரிட்ஜ், பில் புத்தகம், முதல் சரக்கு"
+   ],
+   "watch": [
+    "goods given on credit to neighbours",
+    "அக்கம்பக்கத்தாருக்குக் கடனில் கொடுக்கும் சரக்கு"
+   ],
+   "demand": {
+    "schools": 2,
+    "markets": 3,
+    "hospitals": 1,
+    "offices": 1,
+    "bus_stations": 2,
+    "clothes_shops": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "vegetable shop",
+   "en": "vegetable shop",
+   "ta": "காய்கறிக் கடை",
+   "kind": "retail",
+   "one": [
+    "bill",
+    "பில்"
+   ],
+   "capital": 20000,
+   "rent_start": 2500,
+   "price": 70,
+   "unit_cost": 52,
+   "orders_per_day": 60,
+   "home": false,
+   "words": [
+    "vegetable shop",
+    "vegetable stall",
+    "vegetable business",
+    "vegetable vendor",
+    "vegetables",
+    "vegetable",
+    "காய்கறி கடை",
+    "காய்கறிக் கடை",
+    "காய்கறி வியாபாரம்",
+    "காய்கறி"
+   ],
+   "buy": [
+    "crates, a scale, a cart or rack and shade cover",
+    "கூடைகள், தராசு, வண்டி அல்லது அலமாரி, நிழல் கூரை"
+   ],
+   "watch": [
+    "greens and tomatoes that spoil by evening",
+    "மாலைக்குள் வாடும் கீரை, தக்காளி"
+   ],
+   "demand": {
+    "schools": 2,
+    "markets": 3,
+    "hospitals": 1,
+    "offices": 1,
+    "bus_stations": 2,
+    "clothes_shops": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "flower shop",
+   "en": "flower shop",
+   "ta": "பூக்கடை",
+   "kind": "retail",
+   "one": [
+    "bill",
+    "பில்"
+   ],
+   "capital": 12000,
+   "rent_start": 2000,
+   "price": 50,
+   "unit_cost": 30,
+   "orders_per_day": 50,
+   "home": false,
+   "words": [
+    "flower",
+    "garland",
+    "florist",
+    "பூக்கடை",
+    "பூ கடை",
+    "மாலை கட்டு",
+    "பூ வியாபாரம்"
+   ],
+   "buy": [
+    "buckets, thread, a small stand and a cool box",
+    "வாளிகள், நூல், சிறிய மேசை, ஐஸ் பெட்டி"
+   ],
+   "watch": [
+    "prices that jump on festival days",
+    "பண்டிகை நாட்களில் ஏறும் விலை"
+   ],
+   "demand": {
+    "schools": 2,
+    "markets": 3,
+    "hospitals": 1,
+    "offices": 1,
+    "bus_stations": 2,
+    "clothes_shops": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "stationery",
+   "en": "stationery shop",
+   "ta": "ஸ்டேஷனரி கடை",
+   "kind": "retail",
+   "one": [
+    "bill",
+    "பில்"
+   ],
+   "capital": 70000,
+   "rent_start": 4500,
+   "price": 60,
+   "unit_cost": 42,
+   "orders_per_day": 45,
+   "home": false,
+   "words": [
+    "stationery",
+    "stationary",
+    "book shop",
+    "bookstore",
+    "notebooks",
+    "pens",
+    "ஸ்டேஷனரி",
+    "புத்தகக் கடை",
+    "நோட்டு புத்தக"
+   ],
+   "buy": [
+    "racks, first stock of notebooks and pens, and a counter",
+    "அலமாரிகள், நோட்டு, பேனா முதல் சரக்கு, மேசை"
+   ],
+   "watch": [
+    "quiet months when schools are closed",
+    "பள்ளி விடுமுறை மாதங்கள்"
+   ],
+   "demand": {
+    "schools": 2,
+    "markets": 3,
+    "hospitals": 1,
+    "offices": 1,
+    "bus_stations": 2,
+    "clothes_shops": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "saree shop",
+   "en": "saree and dress shop",
+   "ta": "புடவை, துணிக் கடை",
+   "kind": "retail",
+   "one": [
+    "sale",
+    "விற்பனை"
+   ],
+   "capital": 150000,
+   "rent_start": 7000,
+   "price": 700,
+   "unit_cost": 500,
+   "orders_per_day": 5,
+   "home": true,
+   "words": [
+    "saree",
+    "sari",
+    "textile",
+    "dress shop",
+    "clothes shop",
+    "cloth shop",
+    "garment",
+    "readymade",
+    "clothing",
+    "fashion store",
+    "புடவை",
+    "ஜவுளி",
+    "துணிக் கடை",
+    "துணிக்கடை",
+    "ரெடிமேட்"
+   ],
+   "buy": [
+    "first stock, racks, a mirror and a trial space",
+    "முதல் சரக்கு, அலமாரிகள், கண்ணாடி, போட்டுப் பார்க்கும் இடம்"
+   ],
+   "watch": [
+    "old designs that hold your money",
+    "பணத்தை முடக்கும் பழைய டிசைன்கள்"
+   ],
+   "demand": {
+    "schools": 2,
+    "markets": 3,
+    "hospitals": 1,
+    "offices": 1,
+    "bus_stations": 2,
+    "clothes_shops": 1
+   },
+   "rivals": "clothes_shops",
+   "permit": null
+  },
+  {
+   "id": "fancy store",
+   "en": "fancy store",
+   "ta": "ஃபேன்சி ஸ்டோர்",
+   "kind": "retail",
+   "one": [
+    "bill",
+    "பில்"
+   ],
+   "capital": 60000,
+   "rent_start": 4000,
+   "price": 80,
+   "unit_cost": 50,
+   "orders_per_day": 30,
+   "home": false,
+   "words": [
+    "fancy store",
+    "fancy shop",
+    "cosmetics",
+    "bangle",
+    "gift shop",
+    "toy shop",
+    "toys",
+    "ஃபேன்சி",
+    "வளையல்",
+    "கிஃப்ட் கடை",
+    "பொம்மை"
+   ],
+   "buy": [
+    "racks, display boxes and first stock of bangles, clips and gifts",
+    "அலமாரிகள், காட்சிப் பெட்டிகள், வளையல், கிளிப், பரிசுப் பொருட்கள்"
+   ],
+   "watch": [
+    "too many small items nobody asks for",
+    "யாரும் கேட்காத சிறு பொருட்களை அதிகம் வாங்குவது"
+   ],
+   "demand": {
+    "schools": 2,
+    "markets": 3,
+    "hospitals": 1,
+    "offices": 1,
+    "bus_stations": 2,
+    "clothes_shops": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "footwear shop",
+   "en": "footwear shop",
+   "ta": "செருப்புக் கடை",
+   "kind": "retail",
+   "one": [
+    "pair",
+    "ஜோடி"
+   ],
+   "capital": 120000,
+   "rent_start": 6000,
+   "price": 350,
+   "unit_cost": 240,
+   "orders_per_day": 8,
+   "home": false,
+   "words": [
+    "footwear",
+    "shoe",
+    "slipper",
+    "chappal",
+    "sandal",
+    "செருப்பு",
+    "காலணி"
+   ],
+   "buy": [
+    "racks, a seat, a foot scale and stock in common sizes",
+    "அலமாரிகள், இருக்கை, அளவுகோல், பொதுவான அளவுகளில் சரக்கு"
+   ],
+   "watch": [
+    "odd sizes left at the end",
+    "கடைசியில் மீந்துபோகும் அளவுகள்"
+   ],
+   "demand": {
+    "schools": 2,
+    "markets": 3,
+    "hospitals": 1,
+    "offices": 1,
+    "bus_stations": 2,
+    "clothes_shops": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "medical shop",
+   "en": "medical shop",
+   "ta": "மருந்துக் கடை",
+   "kind": "retail",
+   "one": [
+    "bill",
+    "பில்"
+   ],
+   "capital": 300000,
+   "rent_start": 7000,
+   "price": 180,
+   "unit_cost": 145,
+   "orders_per_day": 40,
+   "home": false,
+   "words": [
+    "medical shop",
+    "pharmacy",
+    "medicine shop",
+    "medicals",
+    "chemist",
+    "drug store",
+    "மருந்துக் கடை",
+    "மருந்து கடை",
+    "மெடிக்கல்",
+    "பார்மசி"
+   ],
+   "buy": [
+    "racks, a fridge, billing software and first stock",
+    "அலமாரிகள், ஃப்ரிட்ஜ், பில்லிங் மென்பொருள், முதல் சரக்கு"
+   ],
+   "watch": [
+    "expired stock and buying without a pharmacist",
+    "காலாவதியாகும் சரக்கு, மருந்தாளர் இல்லாமல் தொடங்குவது"
+   ],
+   "demand": {
+    "schools": 2,
+    "markets": 3,
+    "hospitals": 1,
+    "offices": 1,
+    "bus_stations": 2,
+    "clothes_shops": 1
+   },
+   "rivals": "",
+   "permit": [
+    "Drug licence",
+    "A retail drug licence from the State Drugs Control office, with a registered pharmacist, before you sell any medicine.",
+    "மருந்து விற்கும் முன், மாநில மருந்துக் கட்டுப்பாட்டு அலுவலகத்தின் சில்லறை உரிமமும் பதிவு பெற்ற மருந்தாளரும் தேவை."
+   ]
+  },
+  {
+   "id": "beauty parlour",
+   "en": "beauty parlour",
+   "ta": "அழகு நிலையம்",
+   "kind": "beauty",
+   "one": [
+    "service",
+    "சேவை"
+   ],
+   "capital": 80000,
+   "rent_start": 5000,
+   "price": 300,
+   "unit_cost": 90,
+   "orders_per_day": 6,
+   "home": true,
+   "words": [
+    "beauty parlour",
+    "beauty parlor",
+    "beautician",
+    "parlour",
+    "parlor",
+    "makeup",
+    "bridal",
+    "mehndi",
+    "mehendi",
+    "facial",
+    "beauty",
+    "பியூட்டி",
+    "அழகு நிலையம்",
+    "அழகுக்கலை",
+    "மேக்கப்",
+    "மெஹந்தி",
+    "மருதாணி"
+   ],
+   "buy": [
+    "a chair, mirrors, a facial bed, tools and first products",
+    "நாற்காலி, கண்ணாடிகள், ஃபேஷியல் படுக்கை, கருவிகள், முதல் பொருட்கள்"
+   ],
+   "watch": [
+    "quiet weeks outside the wedding season",
+    "திருமண சீசன் இல்லாத வாரங்கள்"
+   ],
+   "demand": {
+    "colleges": 3,
+    "offices": 2,
+    "schools": 1,
+    "clothes_shops": 2
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "salon",
+   "en": "hair salon",
+   "ta": "முடி திருத்தும் கடை",
+   "kind": "beauty",
+   "one": [
+    "haircut",
+    "முடிவெட்டு"
+   ],
+   "capital": 70000,
+   "rent_start": 5000,
+   "price": 120,
+   "unit_cost": 25,
+   "orders_per_day": 14,
+   "home": false,
+   "words": [
+    "salon",
+    "saloon",
+    "barber",
+    "haircut",
+    "hair cut",
+    "hairdress",
+    "சலூன்",
+    "முடி திருத்த",
+    "முடி வெட்ட",
+    "முடிவெட்டு"
+   ],
+   "buy": [
+    "two chairs, mirrors, trimmers, scissors and towels",
+    "இரண்டு நாற்காலிகள், கண்ணாடிகள், டிரிம்மர், கத்தரிக்கோல், துண்டுகள்"
+   ],
+   "watch": [
+    "crowded Sundays and empty weekdays",
+    "ஞாயிறு கூட்டம், வார நாட்களில் வெறுமை"
+   ],
+   "demand": {
+    "colleges": 3,
+    "offices": 2,
+    "schools": 1,
+    "clothes_shops": 2
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "gym",
+   "en": "gym and yoga centre",
+   "ta": "ஜிம், யோகா மையம்",
+   "kind": "beauty",
+   "one": [
+    "member visit",
+    "உறுப்பினர் வருகை"
+   ],
+   "capital": 400000,
+   "rent_start": 15000,
+   "price": 40,
+   "unit_cost": 10,
+   "orders_per_day": 45,
+   "home": false,
+   "words": [
+    "gym",
+    "yoga",
+    "fitness",
+    "zumba",
+    "ஜிம்",
+    "யோகா",
+    "உடற்பயிற்சி"
+   ],
+   "buy": [
+    "mats, weights, a treadmill, mirrors and good air flow",
+    "மேட், எடைகள், ட்ரெட்மில், கண்ணாடிகள், காற்றோட்டம்"
+   ],
+   "watch": [
+    "members who leave after the first three months",
+    "முதல் மூன்று மாதத்தில் நின்றுவிடும் உறுப்பினர்கள்"
+   ],
+   "demand": {
+    "colleges": 3,
+    "offices": 2,
+    "schools": 1,
+    "clothes_shops": 2
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "bike repair",
+   "en": "two-wheeler repair",
+   "ta": "டூ வீலர் ரிப்பேர்",
+   "kind": "repair",
+   "one": [
+    "service",
+    "சர்வீஸ்"
+   ],
+   "capital": 60000,
+   "rent_start": 5000,
+   "price": 450,
+   "unit_cost": 230,
+   "orders_per_day": 5,
+   "home": false,
+   "words": [
+    "bike repair",
+    "bike service",
+    "two wheeler",
+    "two-wheeler",
+    "motorcycle",
+    "mechanic",
+    "scooter",
+    "cycle shop",
+    "puncture",
+    "tyre",
+    "பைக்",
+    "டூ வீலர்",
+    "மெக்கானிக்",
+    "பஞ்சர்",
+    "சைக்கிள் கடை"
+   ],
+   "buy": [
+    "a tool set, an air compressor, a stand and common spares",
+    "கருவிகள், ஏர் கம்ப்ரசர், ஸ்டாண்ட், பொதுவான உதிரிகள்"
+   ],
+   "watch": [
+    "bikes given back before the bill is paid",
+    "பணம் வாங்காமல் வண்டியைத் திருப்பிக் கொடுப்பது"
+   ],
+   "demand": {
+    "offices": 2,
+    "colleges": 2,
+    "bus_stations": 2,
+    "hospitals": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "electrician",
+   "en": "electrical and plumbing work",
+   "ta": "எலக்ட்ரீஷியன், பிளம்பிங்",
+   "kind": "repair",
+   "one": [
+    "job",
+    "வேலை"
+   ],
+   "capital": 25000,
+   "rent_start": 0,
+   "price": 500,
+   "unit_cost": 150,
+   "orders_per_day": 2,
+   "home": true,
+   "words": [
+    "electrician",
+    "electrical work",
+    "electrical",
+    "wiring",
+    "plumber",
+    "plumbing",
+    "cctv",
+    "carpenter",
+    "painter",
+    "painting work",
+    "எலக்ட்ரீஷியன்",
+    "எலக்ட்ரிக்கல்",
+    "வயரிங்",
+    "பிளம்ப",
+    "தச்சு",
+    "பெயிண்டிங்"
+   ],
+   "buy": [
+    "a tool bag, a tester, a drill and a phone number people remember",
+    "கருவிப் பை, டெஸ்டர், டிரில், மக்கள் நினைவில் வைக்கும் எண்"
+   ],
+   "watch": [
+    "large jobs done without an advance",
+    "முன்பணம் இல்லாமல் செய்யும் பெரிய வேலை"
+   ],
+   "demand": {
+    "offices": 2,
+    "colleges": 2,
+    "bus_stations": 2,
+    "hospitals": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "appliance repair",
+   "en": "AC and appliance repair",
+   "ta": "ஏசி, வீட்டுச் சாதன ரிப்பேர்",
+   "kind": "repair",
+   "one": [
+    "job",
+    "வேலை"
+   ],
+   "capital": 60000,
+   "rent_start": 3000,
+   "price": 600,
+   "unit_cost": 250,
+   "orders_per_day": 3,
+   "home": true,
+   "words": [
+    "ac repair",
+    "ac service",
+    "fridge repair",
+    "washing machine",
+    "appliance",
+    "tv repair",
+    "computer repair",
+    "laptop repair",
+    "computer service",
+    "ஏசி",
+    "ஃப்ரிட்ஜ் ரிப்பேர்",
+    "வாஷிங் மெஷின்",
+    "டிவி ரிப்பேர்",
+    "கம்ப்யூட்டர் ரிப்பேர்",
+    "லேப்டாப்"
+   ],
+   "buy": [
+    "gauges, a vacuum pump, a tool kit and a two-wheeler",
+    "கேஜ், வேக்யூம் பம்ப், கருவிகள், இருசக்கர வாகனம்"
+   ],
+   "watch": [
+    "very little AC work in the cool months",
+    "குளிர் மாதங்களில் குறையும் ஏசி வேலை"
+   ],
+   "demand": {
+    "offices": 2,
+    "colleges": 2,
+    "bus_stations": 2,
+    "hospitals": 1
+   },
+   "rivals": "phone_shops",
+   "permit": null
+  },
+  {
+   "id": "car wash",
+   "en": "car and bike wash",
+   "ta": "வாகன வாஷ்",
+   "kind": "repair",
+   "one": [
+    "wash",
+    "வாஷ்"
+   ],
+   "capital": 90000,
+   "rent_start": 7000,
+   "price": 150,
+   "unit_cost": 50,
+   "orders_per_day": 12,
+   "home": false,
+   "words": [
+    "car wash",
+    "bike wash",
+    "water wash",
+    "car service",
+    "car care",
+    "கார் வாஷ்",
+    "வாட்டர் வாஷ்",
+    "வண்டி கழுவ"
+   ],
+   "buy": [
+    "a pressure pump, a water tank, drains and cleaning liquid",
+    "பிரஷர் பம்ப், தண்ணீர் தொட்டி, வடிகால், சோப்புத் திரவம்"
+   ],
+   "watch": [
+    "water shortage in summer",
+    "கோடைத் தண்ணீர்ப் பற்றாக்குறை"
+   ],
+   "demand": {
+    "offices": 2,
+    "colleges": 2,
+    "bus_stations": 2,
+    "hospitals": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "laundry",
+   "en": "laundry and ironing",
+   "ta": "சலவை, இஸ்திரி",
+   "kind": "service",
+   "one": [
+    "piece",
+    "உருப்படி"
+   ],
+   "capital": 30000,
+   "rent_start": 2500,
+   "price": 12,
+   "unit_cost": 4,
+   "orders_per_day": 120,
+   "home": true,
+   "words": [
+    "laundry",
+    "ironing",
+    "iron shop",
+    "dry clean",
+    "washing clothes",
+    "dhobi",
+    "சலவை",
+    "இஸ்திரி",
+    "லாண்டரி",
+    "துணி துவை"
+   ],
+   "buy": [
+    "an iron, a table, a washing machine and name tags",
+    "இஸ்திரி பெட்டி, மேசை, வாஷிங் மெஷின், பெயர் குறிச்சீட்டு"
+   ],
+   "watch": [
+    "mixed-up or damaged clothes",
+    "மாறிப்போகும் அல்லது சேதமாகும் துணி"
+   ],
+   "demand": {
+    "offices": 3,
+    "hospitals": 2,
+    "hostels": 2,
+    "bus_stations": 2
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "cleaning service",
+   "en": "house cleaning service",
+   "ta": "வீடு சுத்தம் செய்யும் சேவை",
+   "kind": "service",
+   "one": [
+    "job",
+    "வேலை"
+   ],
+   "capital": 25000,
+   "rent_start": 0,
+   "price": 800,
+   "unit_cost": 400,
+   "orders_per_day": 2,
+   "home": true,
+   "words": [
+    "cleaning service",
+    "house cleaning",
+    "home cleaning",
+    "cleaning",
+    "pest control",
+    "housekeeping",
+    "சுத்தம் செய்யும்",
+    "கிளீனிங்",
+    "வீடு சுத்த"
+   ],
+   "buy": [
+    "a vacuum cleaner, mops, cleaning liquid, gloves and a trusted helper",
+    "வேக்யூம் கிளீனர், துடைப்பான், சுத்தத் திரவம், கையுறை, நம்பகமான உதவியாளர்"
+   ],
+   "watch": [
+    "helpers who stop coming without notice",
+    "சொல்லாமல் நின்றுவிடும் உதவியாளர்கள்"
+   ],
+   "demand": {
+    "offices": 3,
+    "hospitals": 2,
+    "hostels": 2,
+    "bus_stations": 2
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "water can supply",
+   "en": "water can supply",
+   "ta": "தண்ணீர் கேன் சப்ளை",
+   "kind": "service",
+   "one": [
+    "can",
+    "கேன்"
+   ],
+   "capital": 50000,
+   "rent_start": 3000,
+   "price": 35,
+   "unit_cost": 18,
+   "orders_per_day": 80,
+   "home": false,
+   "words": [
+    "water can",
+    "water supply",
+    "mineral water",
+    "ro water",
+    "gas delivery",
+    "delivery service",
+    "courier",
+    "தண்ணீர் கேன்",
+    "வாட்டர் கேன்",
+    "தண்ணீர் சப்ளை",
+    "கூரியர்"
+   ],
+   "buy": [
+    "cans, a load vehicle, a phone list and a small store room",
+    "கேன்கள், சரக்கு வண்டி, வாடிக்கையாளர் பட்டியல், சிறிய அறை"
+   ],
+   "watch": [
+    "cans that never come back",
+    "திரும்பி வராத கேன்கள்"
+   ],
+   "demand": {
+    "offices": 3,
+    "hospitals": 2,
+    "hostels": 2,
+    "bus_stations": 2
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "taxi",
+   "en": "taxi and auto service",
+   "ta": "டாக்சி, ஆட்டோ",
+   "kind": "service",
+   "one": [
+    "trip",
+    "சவாரி"
+   ],
+   "capital": 150000,
+   "rent_start": 0,
+   "price": 250,
+   "unit_cost": 120,
+   "orders_per_day": 8,
+   "home": true,
+   "words": [
+    "taxi",
+    "cab",
+    "auto rickshaw",
+    "auto driver",
+    "share auto",
+    "travels",
+    "transport",
+    "tourist",
+    "goods auto",
+    "டாக்சி",
+    "ஆட்டோ",
+    "டிராவல்ஸ்",
+    "வாடகை வண்டி"
+   ],
+   "buy": [
+    "the first payment for a vehicle, a permit, insurance and a phone mount",
+    "வண்டிக்கு முதல் தவணை, பெர்மிட், காப்பீடு, போன் ஸ்டாண்ட்"
+   ],
+   "watch": [
+    "loan instalments in weeks with few trips",
+    "சவாரி குறைந்த வாரத்திலும் வரும் தவணை"
+   ],
+   "demand": {
+    "offices": 3,
+    "hospitals": 2,
+    "hostels": 2,
+    "bus_stations": 2
+   },
+   "rivals": "",
+   "permit": [
+    "Vehicle permit",
+    "A commercial registration, permit, fitness certificate and commercial insurance from the RTO.",
+    "ஆர்டிஓ அலுவலகத்தில் வணிகப் பதிவு, பெர்மிட், தகுதிச் சான்று, வணிகக் காப்பீடு தேவை."
+   ]
+  },
+  {
+   "id": "xerox centre",
+   "en": "xerox and online services centre",
+   "ta": "ஜெராக்ஸ், ஆன்லைன் சேவை மையம்",
+   "kind": "office",
+   "one": [
+    "order",
+    "ஆர்டர்"
+   ],
+   "capital": 90000,
+   "rent_start": 5000,
+   "price": 30,
+   "unit_cost": 12,
+   "orders_per_day": 70,
+   "home": false,
+   "words": [
+    "xerox",
+    "photocopy",
+    "printing",
+    "browsing",
+    "internet centre",
+    "internet cafe",
+    "online services",
+    "e sevai",
+    "esevai",
+    "dtp",
+    "flex banner",
+    "ஜெராக்ஸ்",
+    "பிரிண்டிங்",
+    "பிரவுசிங்",
+    "இ சேவை",
+    "பிளக்ஸ்"
+   ],
+   "buy": [
+    "a copier, a computer, a scanner, a UPS and an internet line",
+    "ஜெராக்ஸ் மெஷின், கம்ப்யூட்டர், ஸ்கேனர், யுபிஎஸ், இணைய இணைப்பு"
+   ],
+   "watch": [
+    "copier repair bills",
+    "ஜெராக்ஸ் மெஷின் பழுதுச் செலவு"
+   ],
+   "demand": {
+    "colleges": 3,
+    "schools": 2,
+    "offices": 3
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "photography",
+   "en": "photography",
+   "ta": "புகைப்படத் தொழில்",
+   "kind": "office",
+   "one": [
+    "booking",
+    "புக்கிங்"
+   ],
+   "capital": 150000,
+   "rent_start": 4000,
+   "price": 6000,
+   "unit_cost": 2500,
+   "orders_per_day": 0.25,
+   "home": true,
+   "words": [
+    "photography",
+    "photograph",
+    "photo studio",
+    "videograph",
+    "camera",
+    "photo shop",
+    "video editing",
+    "போட்டோ",
+    "புகைப்பட",
+    "வீடியோ எடு",
+    "கேமரா"
+   ],
+   "buy": [
+    "a camera, two lenses, a light, a laptop and backup storage",
+    "கேமரா, இரண்டு லென்ஸ், லைட், லேப்டாப், பேக்கப்"
+   ],
+   "watch": [
+    "months with no weddings",
+    "திருமணம் இல்லாத மாதங்கள்"
+   ],
+   "demand": {
+    "colleges": 3,
+    "schools": 2,
+    "offices": 3
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "event decoration",
+   "en": "event decoration",
+   "ta": "விழா அலங்காரம்",
+   "kind": "office",
+   "one": [
+    "event",
+    "விழா"
+   ],
+   "capital": 80000,
+   "rent_start": 3000,
+   "price": 7000,
+   "unit_cost": 4200,
+   "orders_per_day": 0.25,
+   "home": true,
+   "words": [
+    "event",
+    "decoration",
+    "decorator",
+    "balloon",
+    "wedding planner",
+    "stage",
+    "party planning",
+    "sound system",
+    "tent house",
+    "அலங்கார",
+    "விழா",
+    "மேடை",
+    "பலூன்",
+    "பந்தல்"
+   ],
+   "buy": [
+    "cloth, frames, lights, balloons and a small store room",
+    "துணிகள், ஃபிரேம், விளக்குகள், பலூன், பொருள் வைக்கும் அறை"
+   ],
+   "watch": [
+    "bookings taken without an advance",
+    "முன்பணம் இல்லாமல் எடுக்கும் புக்கிங்"
+   ],
+   "demand": {
+    "colleges": 3,
+    "schools": 2,
+    "offices": 3
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "digital services",
+   "en": "website and social media work",
+   "ta": "வெப்சைட், சமூக ஊடக வேலை",
+   "kind": "office",
+   "one": [
+    "project",
+    "பணி"
+   ],
+   "capital": 50000,
+   "rent_start": 0,
+   "price": 5000,
+   "unit_cost": 800,
+   "orders_per_day": 0.3,
+   "home": true,
+   "words": [
+    "website",
+    "web design",
+    "digital marketing",
+    "social media",
+    "graphic design",
+    "freelanc",
+    "app develop",
+    "software",
+    "youtube",
+    "content writ",
+    "it company",
+    "வெப்சைட்",
+    "டிஜிட்டல் மார்க்கெட்டிங்",
+    "யூடியூப்",
+    "கிராபிக்"
+   ],
+   "buy": [
+    "a laptop, an internet line and three sample works to show",
+    "லேப்டாப், இணைய இணைப்பு, காட்ட மூன்று மாதிரி வேலைகள்"
+   ],
+   "watch": [
+    "work that grows after the price is fixed",
+    "விலை பேசிய பிறகு கூடும் வேலை"
+   ],
+   "demand": {
+    "colleges": 3,
+    "schools": 2,
+    "offices": 3
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "tuition centre",
+   "en": "tuition centre",
+   "ta": "டியூஷன் சென்டர்",
+   "kind": "teach",
+   "one": [
+    "student visit",
+    "மாணவர் வருகை"
+   ],
+   "capital": 15000,
+   "rent_start": 3000,
+   "price": 25,
+   "unit_cost": 3,
+   "orders_per_day": 30,
+   "home": true,
+   "words": [
+    "tuition",
+    "coaching",
+    "teaching",
+    "spoken english",
+    "hindi class",
+    "dance class",
+    "music class",
+    "drawing class",
+    "academy",
+    "டியூஷன்",
+    "பயிற்சி மையம்",
+    "பாடம் சொல்லி",
+    "நடன வகுப்பு",
+    "இசை வகுப்பு"
+   ],
+   "buy": [
+    "a board, mats or benches, a fan and printed notes",
+    "கரும்பலகை, பாய் அல்லது பெஞ்ச், மின்விசிறி, குறிப்புகள்"
+   ],
+   "watch": [
+    "fees that come late and the summer break",
+    "தாமதமாக வரும் கட்டணம், கோடை விடுமுறை"
+   ],
+   "demand": {
+    "schools": 4,
+    "colleges": 2,
+    "offices": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "computer class",
+   "en": "computer class",
+   "ta": "கம்ப்யூட்டர் வகுப்பு",
+   "kind": "teach",
+   "one": [
+    "student visit",
+    "மாணவர் வருகை"
+   ],
+   "capital": 200000,
+   "rent_start": 7000,
+   "price": 45,
+   "unit_cost": 8,
+   "orders_per_day": 30,
+   "home": false,
+   "words": [
+    "computer class",
+    "computer centre",
+    "computer center",
+    "computer training",
+    "computer course",
+    "typing class",
+    "tally class",
+    "கம்ப்யூட்டர் சென்டர்",
+    "கம்ப்யூட்டர் வகுப்பு",
+    "கம்ப்யூட்டர் கிளாஸ்",
+    "டைப்பிங்"
+   ],
+   "buy": [
+    "five computers, a UPS, tables and licensed software",
+    "ஐந்து கம்ப்யூட்டர், யுபிஎஸ், மேசைகள், உரிமம் பெற்ற மென்பொருள்"
+   ],
+   "watch": [
+    "seats that stay empty in school hours",
+    "பள்ளி நேரத்தில் காலியாக இருக்கும் இடங்கள்"
+   ],
+   "demand": {
+    "schools": 4,
+    "colleges": 2,
+    "offices": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "daycare",
+   "en": "child daycare",
+   "ta": "குழந்தைகள் காப்பகம்",
+   "kind": "teach",
+   "one": [
+    "child day",
+    "குழந்தை வருகை"
+   ],
+   "capital": 100000,
+   "rent_start": 8000,
+   "price": 130,
+   "unit_cost": 50,
+   "orders_per_day": 12,
+   "home": true,
+   "words": [
+    "daycare",
+    "day care",
+    "creche",
+    "play school",
+    "playschool",
+    "baby sitting",
+    "babysit",
+    "elder care",
+    "குழந்தைகள் காப்பக",
+    "டே கேர்",
+    "பிளே ஸ்கூல்",
+    "கிரெச்"
+   ],
+   "buy": [
+    "mats, toys, a safe gate, a clean toilet and a trained helper",
+    "பாய்கள், பொம்மைகள், பாதுகாப்பான கதவு, சுத்தமான கழிப்பறை, பயிற்சி பெற்ற உதவியாளர்"
+   ],
+   "watch": [
+    "taking more children than your helpers can watch",
+    "கவனிக்க முடிந்ததை விட அதிகக் குழந்தைகளைச் சேர்ப்பது"
+   ],
+   "demand": {
+    "schools": 4,
+    "colleges": 2,
+    "offices": 1
+   },
+   "rivals": "",
+   "permit": [
+    "Child care registration",
+    "Ask the District Child Protection or Social Welfare office which registration a daycare needs before you admit children.",
+    "குழந்தைகளைச் சேர்க்கும் முன், எந்தப் பதிவு தேவை என்று மாவட்டக் குழந்தைப் பாதுகாப்பு அல்லது சமூக நல அலுவலகத்தில் கேளுங்கள்."
+   ]
+  },
+  {
+   "id": "soap and candles",
+   "en": "soap and candle making",
+   "ta": "சோப்பு, மெழுகுவர்த்தி தொழில்",
+   "kind": "make",
+   "one": [
+    "piece",
+    "உருப்படி"
+   ],
+   "capital": 15000,
+   "rent_start": 1500,
+   "price": 50,
+   "unit_cost": 25,
+   "orders_per_day": 25,
+   "home": true,
+   "words": [
+    "soap",
+    "candle",
+    "agarbatti",
+    "incense",
+    "detergent",
+    "phenyl",
+    "cleaning liquid",
+    "sanitary napkin",
+    "napkin",
+    "சோப்பு",
+    "மெழுகுவர்த்தி",
+    "ஊதுபத்தி",
+    "பினாயில்",
+    "நாப்கின்"
+   ],
+   "buy": [
+    "moulds, raw material, a scale, labels and packing",
+    "அச்சுகள், மூலப்பொருள், தராசு, லேபிள், பேக்கிங்"
+   ],
+   "watch": [
+    "shops that take stock and pay months later",
+    "சரக்கை எடுத்து மாதக் கணக்கில் பணம் தராத கடைகள்"
+   ],
+   "demand": {
+    "schools": 2,
+    "clothes_shops": 2,
+    "markets": 3,
+    "colleges": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "jewellery making",
+   "en": "handmade jewellery",
+   "ta": "கைவினை நகைகள்",
+   "kind": "make",
+   "one": [
+    "piece",
+    "உருப்படி"
+   ],
+   "capital": 12000,
+   "rent_start": 1500,
+   "price": 150,
+   "unit_cost": 60,
+   "orders_per_day": 6,
+   "home": true,
+   "words": [
+    "jewellery",
+    "jewelry",
+    "imitation jewel",
+    "terracotta jewel",
+    "silk thread",
+    "earring",
+    "necklace",
+    "handicraft",
+    "craft",
+    "handmade",
+    "நகை",
+    "கைவினை",
+    "தோடு",
+    "ஜிமிக்கி"
+   ],
+   "buy": [
+    "beads, wire, tools, boxes and a phone with a good camera",
+    "மணிகள், கம்பி, கருவிகள், பெட்டிகள், நல்ல கேமரா போன்"
+   ],
+   "watch": [
+    "copying the same design as everyone else",
+    "மற்றவர்களைப் போல ஒரே டிசைன் செய்வது"
+   ],
+   "demand": {
+    "schools": 2,
+    "clothes_shops": 2,
+    "markets": 3,
+    "colleges": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "embroidery",
+   "en": "aari embroidery",
+   "ta": "ஆரி வேலை",
+   "kind": "make",
+   "one": [
+    "blouse",
+    "பிளவுஸ்"
+   ],
+   "capital": 15000,
+   "rent_start": 2000,
+   "price": 900,
+   "unit_cost": 250,
+   "orders_per_day": 1,
+   "home": true,
+   "words": [
+    "embroidery",
+    "aari",
+    "aari work",
+    "zardosi",
+    "ஆரி",
+    "எம்பிராய்டரி"
+   ],
+   "buy": [
+    "a frame, aari needles, beads, thread and good light",
+    "ஃபிரேம், ஆரி ஊசிகள், மணிகள், நூல், நல்ல வெளிச்சம்"
+   ],
+   "watch": [
+    "pricing by the design and not by your hours",
+    "உங்கள் நேரத்தைக் கணக்கிடாமல் விலை வைப்பது"
+   ],
+   "demand": {
+    "schools": 2,
+    "clothes_shops": 2,
+    "markets": 3,
+    "colleges": 1
+   },
+   "rivals": "tailors",
+   "permit": null
+  },
+  {
+   "id": "paper bags",
+   "en": "paper bag and packing work",
+   "ta": "காகிதப் பை தொழில்",
+   "kind": "make",
+   "one": [
+    "bag",
+    "பை"
+   ],
+   "capital": 25000,
+   "rent_start": 2500,
+   "price": 6,
+   "unit_cost": 3.5,
+   "orders_per_day": 250,
+   "home": true,
+   "words": [
+    "paper bag",
+    "paper cup",
+    "cloth bag",
+    "jute bag",
+    "packing box",
+    "areca plate",
+    "leaf plate",
+    "காகிதப் பை",
+    "பேப்பர் கப்",
+    "துணிப்பை",
+    "பாக்கு மட்டை"
+   ],
+   "buy": [
+    "paper, glue, a cutter, a creasing tool and a dry room",
+    "காகிதம், பசை, கட்டர், மடிப்புக் கருவி, ஈரமில்லாத அறை"
+   ],
+   "watch": [
+    "damp stock in the rains",
+    "மழையில் ஈரமாகும் சரக்கு"
+   ],
+   "demand": {
+    "schools": 2,
+    "clothes_shops": 2,
+    "markets": 3,
+    "colleges": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "silver anklets",
+   "en": "silver anklet work",
+   "ta": "வெள்ளிக் கொலுசு வேலை",
+   "kind": "make",
+   "one": [
+    "pair",
+    "ஜோடி"
+   ],
+   "capital": 80000,
+   "rent_start": 3000,
+   "price": 350,
+   "unit_cost": 180,
+   "orders_per_day": 4,
+   "home": true,
+   "words": [
+    "anklet",
+    "silver work",
+    "silver business",
+    "silver",
+    "கொலுசு",
+    "வெள்ளி"
+   ],
+   "buy": [
+    "a small furnace, polishing tools, a precise scale and a safe",
+    "சிறிய உலை, மெருகூட்டும் கருவிகள், துல்லியத் தராசு, பாதுகாப்புப் பெட்டி"
+   ],
+   "watch": [
+    "silver price changes between order and delivery",
+    "ஆர்டருக்கும் டெலிவரிக்கும் இடையே மாறும் வெள்ளி விலை"
+   ],
+   "demand": {
+    "schools": 2,
+    "clothes_shops": 2,
+    "markets": 3,
+    "colleges": 1
+   },
+   "rivals": "",
+   "permit": [
+    "Hallmark rules",
+    "Ask a BIS office or an assaying centre how hallmarking applies to silver you sell under your own name.",
+    "உங்கள் பெயரில் விற்கும் வெள்ளிக்கு ஹால்மார்க் விதி எப்படிப் பொருந்தும் என்று BIS அலுவலகத்தில் கேளுங்கள்."
+   ]
+  },
+  {
+   "id": "dairy",
+   "en": "dairy farming",
+   "ta": "பால் பண்ணை",
+   "kind": "farm",
+   "one": [
+    "litre",
+    "லிட்டர்"
+   ],
+   "capital": 160000,
+   "rent_start": 0,
+   "price": 42,
+   "unit_cost": 28,
+   "orders_per_day": 18,
+   "home": true,
+   "words": [
+    "dairy",
+    "cow",
+    "buffalo",
+    "milk business",
+    "milk booth",
+    "milk",
+    "பால் பண்ணை",
+    "மாட்டுப் பண்ணை",
+    "மாடு",
+    "பால் வியாபாரம்",
+    "பால்"
+   ],
+   "buy": [
+    "two milch cows, a shed, feed for two months, cans and a vet's number",
+    "இரண்டு கறவை மாடுகள், கொட்டகை, இரண்டு மாதத் தீவனம், கேன்கள், கால்நடை மருத்துவர் எண்"
+   ],
+   "watch": [
+    "dry months and feed price rises",
+    "கறவை இல்லாத மாதங்கள், தீவன விலை உயர்வு"
+   ],
+   "demand": {
+    "markets": 3,
+    "hostels": 2,
+    "hospitals": 1,
+    "colleges": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "goat farming",
+   "en": "goat farming",
+   "ta": "ஆடு வளர்ப்பு",
+   "kind": "farm",
+   "one": [
+    "goat",
+    "ஆடு"
+   ],
+   "capital": 100000,
+   "rent_start": 0,
+   "price": 8500,
+   "unit_cost": 5500,
+   "orders_per_day": 0.15,
+   "home": true,
+   "words": [
+    "goat",
+    "sheep",
+    "ஆடு",
+    "ஆட்டுப் பண்ணை"
+   ],
+   "buy": [
+    "ten goats, a raised shed, fencing, feed and vaccines",
+    "பத்து ஆடுகள், உயரமான கொட்டகை, வேலி, தீவனம், தடுப்பூசி"
+   ],
+   "watch": [
+    "disease in the rains and no income for the first months",
+    "மழைக்கால நோய், முதல் சில மாதங்கள் வருமானம் இல்லாதது"
+   ],
+   "demand": {
+    "markets": 3,
+    "hostels": 2,
+    "hospitals": 1,
+    "colleges": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "poultry",
+   "en": "poultry farming",
+   "ta": "கோழிப் பண்ணை",
+   "kind": "farm",
+   "one": [
+    "bird",
+    "கோழி"
+   ],
+   "capital": 80000,
+   "rent_start": 1500,
+   "price": 320,
+   "unit_cost": 220,
+   "orders_per_day": 3,
+   "home": true,
+   "words": [
+    "poultry",
+    "hen",
+    "country chicken",
+    "chicken farm",
+    "egg",
+    "quail",
+    "duck",
+    "கோழிப் பண்ணை",
+    "கோழிப்பண்ணை",
+    "நாட்டுக்கோழி",
+    "கோழி வளர்ப்பு",
+    "முட்டை",
+    "காடை"
+   ],
+   "buy": [
+    "a shed, chicks, feeders, a brooder lamp and vaccines",
+    "கொட்டகை, குஞ்சுகள், தீவனத் தட்டு, வெப்ப விளக்கு, தடுப்பூசி"
+   ],
+   "watch": [
+    "one disease that reaches every bird",
+    "எல்லாக் கோழிகளுக்கும் பரவும் ஒரு நோய்"
+   ],
+   "demand": {
+    "markets": 3,
+    "hostels": 2,
+    "hospitals": 1,
+    "colleges": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "mushroom",
+   "en": "mushroom growing",
+   "ta": "காளான் வளர்ப்பு",
+   "kind": "farm",
+   "one": [
+    "packet",
+    "பாக்கெட்"
+   ],
+   "capital": 30000,
+   "rent_start": 1500,
+   "price": 50,
+   "unit_cost": 25,
+   "orders_per_day": 20,
+   "home": true,
+   "words": [
+    "mushroom",
+    "காளான்"
+   ],
+   "buy": [
+    "spawn, straw, bags, racks and a cool humid room",
+    "காளான் விதை, வைக்கோல், பைகள், அலமாரிகள், குளிர்ந்த ஈரமான அறை"
+   ],
+   "watch": [
+    "harvest with no buyer fixed, since it lasts two days",
+    "வாங்குபவர் இல்லாமல் அறுவடை; இரண்டு நாள்தான் தாங்கும்"
+   ],
+   "demand": {
+    "markets": 3,
+    "hostels": 2,
+    "hospitals": 1,
+    "colleges": 1
+   },
+   "rivals": "",
+   "permit": null
+  },
+  {
+   "id": "plant nursery",
+   "en": "plant nursery",
+   "ta": "செடி நர்சரி",
+   "kind": "farm",
+   "one": [
+    "plant",
+    "செடி"
+   ],
+   "capital": 35000,
+   "rent_start": 2500,
+   "price": 60,
+   "unit_cost": 25,
+   "orders_per_day": 15,
+   "home": true,
+   "words": [
+    "nursery",
+    "plants",
+    "gardening",
+    "garden",
+    "terrace garden",
+    "saplings",
+    "நர்சரி",
+    "செடி",
+    "தோட்ட",
+    "நாற்று"
+   ],
+   "buy": [
+    "a shade net, pots, soil mix, saplings and a water line",
+    "நிழல் வலை, தொட்டிகள், மண் கலவை, நாற்றுகள், தண்ணீர் வசதி"
+   ],
+   "watch": [
+    "summer heat and unsold flowering plants",
+    "கோடை வெப்பம், விற்காத பூச்செடிகள்"
+   ],
+   "demand": {
+    "markets": 3,
+    "hostels": 2,
+    "hospitals": 1,
+    "colleges": 1
+   },
+   "rivals": "",
+   "permit": null
+  }
+ ]
+}

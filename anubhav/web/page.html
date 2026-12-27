@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Anubhav</title><link rel="stylesheet" href="/paper.css"></head>
+<body class="paper"><main>
+{% if kind == "error" %}<h1>Not available</h1><p>{{ msg }}</p><p><a href="/">Back to Anubhav</a></p>
+{% elif kind == "menu" %}<h1>{{ shop }}</h1><p>{{ area or "Salem" }}</p><table>{% for k, v in items.items() %}<tr><td>{{ k|capitalize }}</td><td class="num">{{ v|rs }}</td></tr>{% endfor %}</table><p class="small">Send your order to the shop on WhatsApp.</p>
+{% elif kind == "report" %}
+<h1>Project report: {{ name }}</h1><p>{{ "Home-based" if p.home else (p.area or "Area to be decided") }}, Salem, Tamil Nadu. Prepared {{ today.strftime("%d %B %Y") }}.</p>
+<p class="blank">Applicant name: <span></span></p>
+{% if ev.demo %}<p class="flag">Draft with demo data. Typical figures below come from invented stories. Replace them with your own quotes before giving this to a bank.</p>{% endif %}
+{% if m %}<h2>Cost and funds</h2><table><tr><td>Estimated cost to start</td><td class="num">{{ m.need|rs }}</td></tr><tr><td>Applicant's own money</td><td class="num">{{ m.own|rs }}</td></tr><tr><td>Loan requested</td><td class="num">{{ m.gap|rs }}</td></tr></table>{% endif %}
+{% if plan %}{% set q = plan.typical or plan.earn %}{% set gross = q * plan.margin * a.DAYS %}
+<h2>Expected month</h2><table><tr><td>Expected orders a day</td><td class="num">{{ q }}</td></tr><tr><td>Sales ({{ q }} × {{ plan.price|rs }} × {{ a.DAYS }} days)</td><td class="num">{{ (q*plan.price*a.DAYS)|rs }}</td></tr><tr><td>Materials ({{ plan.cost|rs }} each)</td><td class="num">{{ (q*plan.cost*a.DAYS)|rs }}</td></tr><tr><td>Rent</td><td class="num">{{ plan.rent|rs }}</td></tr><tr><td>Left before repayment</td><td class="num">{{ (gross-plan.rent)|rs }}</td></tr>{% if m and m.gap %}<tr><td>Repayment, {{ a.LOAN_MONTHS }} months at an assumed {{ (a.LOAN_RATE*100)|int }}%</td><td class="num">{{ m.emi|rs }}</td></tr>{% endif %}</table>
+<p>Rent is covered at {{ plan.cover }} orders a day.</p>{% endif %}
+<h2>Risks and how they are handled</h2><ul>{% for r, n in ev.reasons[:4] %}<li>{{ r|capitalize }}: {{ {"wastage":"cook only against confirmed orders","rent rise":"written rent agreement for the first year","competition":"rival shops counted before paying an advance","credit given":"same-day cash or UPI only","costly borrowing":"bank or SHG loan only","late delivery":"orders stopped ten days before festivals","input prices":"cost per unit checked every month","seasonal demand":"office customers added alongside students"}.get(r, "one month of expenses kept aside") }}</li>{% endfor %}</ul>
+<p class="small">Rent, price, cost and orders are middle values from {{ ev.n }} founder stories, or rough planning figures where stories are few, unless the applicant gave their own.</p>
+{% elif kind == "csc" %}
+<h1>Registration sheet for the service centre</h1><p>{{ name|capitalize }}, {{ "home-based" if p.home else (p.area or "area to be decided") }}, Salem. Prepared {{ today.strftime("%d %B %Y") }}.</p>
+{% for l in ["Owner's name", "Business name", "Address"] %}<p class="blank">{{ l }}: <span>{{ p.shop if l == "Business name" and p.shop else "" }}</span></p>{% endfor %}
+<table><tr><td>Type of activity</td><td>{{ name|capitalize }}</td></tr><tr><td>Expected investment</td><td>{{ (p.need or 0)|rs if p.need else "To be confirmed" }}</td></tr><tr><td>Owner is a woman</td><td>{{ {True:"Yes",False:"No"}.get(p.woman, "Not stated") }}</td></tr></table>
+{% for r in regs %}<h2>☐ {{ r.name }} {{ "(now)" if r.now else "(later)" }}</h2><p>{{ r.why.en }}</p><p>Bring: {{ r.docs.en }}.{% if r.url %} <a href="{{ r.url }}">{{ r.url }}</a>{% endif %}</p>{% endfor %}
+<p class="flag">Show Aadhaar and bank papers only to the operator. Anubhav does not store them.</p>
+{% elif kind == "loan" %}
+<h1>Record of income: {{ name }}</h1><p>{{ p.shop or "" }} {{ p.area or "" }} Salem. {{ first }} to {{ last }}, {{ days }} days recorded. Prepared {{ today.strftime("%d %B %Y") }}.</p><p class="blank">Applicant name: <span></span></p>
+{% if demo %}<p class="flag">PRACTICE DATA. This file includes invented entries. Do not give it to a bank.</p>{% endif %}
+<table><tr><th>Month</th><th class="num">Days</th><th class="num">Sales</th><th class="num">Spent</th><th class="num">Left</th></tr>{% for m in months %}<tr><td>{{ m.month }}</td><td class="num">{{ m.days }}</td><td class="num">{{ m.sales|rs }}</td><td class="num">{{ m.spent|rs }}</td><td class="num">{{ m.profit|rs }}</td></tr>{% endfor %}<tr><th>Total</th><th class="num">{{ days }}</th><th class="num">{{ tot.sales|rs }}</th><th class="num">{{ tot.spent|rs }}</th><th class="num">{{ tot.profit|rs }}</th></tr></table>
+<p class="small">These figures were recorded by the applicant day by day and have not been checked by anyone. Please compare them with bank or UPI statements.</p>
+{% endif %}
+</main></body></html>

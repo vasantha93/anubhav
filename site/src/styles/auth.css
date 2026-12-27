@@ -1,0 +1,37 @@
+/* Login, sign-up and password reset: the street at dusk beside a quiet form */
+.auth { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); background: var(--cream); }
+.authArt { position: sticky; top: 0; height: 100svh; isolation: isolate; overflow: hidden; background: var(--forest); color: #fff; padding: 2rem clamp(1.6rem, 4vw, 4rem) 0; }
+.authSay { margin-top: clamp(1.6rem, 6.5vh, 4.5rem); max-width: 40rem; }
+.authArt h2 { font-size: clamp(2.4rem, 1rem + 3.1vw, 4.6rem); line-height: .98; letter-spacing: -.05em; }
+:lang(ta) .authArt h2 { font-size: clamp(1.7rem, 1rem + 1.9vw, 2.9rem); line-height: 1.28; letter-spacing: 0; }
+.authSay p { max-width: 34rem; margin-top: 1.2rem; font-size: 1.12rem; color: #ddd2e1; }
+.authStreet { position: absolute; z-index: -1; inset: auto 0 0; height: clamp(260px, 50vh, 470px); } .authStreet .town { height: 100%; }
+.moon { position: absolute; z-index: -2; right: -7vw; top: -7vw; width: 30vw; height: 30vw; border-radius: 50%; background: #421d4f; box-shadow: 0 0 0 5vw #391845, 0 0 0 10vw #34153f; }
+.authForm { padding: 1.4rem clamp(1.2rem, 5vw, 5rem) 2rem; display: grid; grid-template-rows: auto 1fr; justify-items: center; align-items: center; }
+.authForm > header { justify-self: end; }
+.authCard { width: 100%; max-width: 430px; padding: 1.4rem 0; }
+.authCard h1 { font-size: clamp(2.5rem, 1.8rem + 1.8vw, 3.6rem); letter-spacing: -.05em; color: var(--forest); } :lang(ta) .authCard h1 { font-size: clamp(1.8rem, 1.4rem + 1.2vw, 2.4rem); line-height: 1.3; letter-spacing: 0; }
+.authSub { font-size: 1.12rem; color: var(--soft); margin: .7rem 0 2rem; }
+.already { background: var(--sage); border-radius: 6px; padding: .75rem 1rem; margin-bottom: 1.3rem; }
+/* one line under each box instead of a frame around it */
+.authForm .field > div { position: relative; }
+.authForm .field input { min-height: 56px; padding: .4rem 3rem .4rem 2.4rem; border: 0; border-bottom: 2px solid var(--edge); border-radius: 0; background: none; font-size: 1.12rem; }
+.authForm .field input:focus { border-color: var(--ember); box-shadow: 0 2px 0 var(--ember); }
+.authForm .field.ok input { border-color: var(--emerald); } .authForm .field.bad input { border-color: var(--rust); }
+.authForm .field label { margin: 0; } .authForm .field:focus-within label { color: var(--ember); }
+.fieldIcon { position: absolute; left: .1rem; top: 17px; width: 22px; height: 22px; color: var(--soft); transition: color .25s; pointer-events: none; } .field:focus-within .fieldIcon { color: var(--ember); }
+.tickOk { position: absolute; right: .5rem; top: 17px; width: 22px; height: 22px; color: var(--good); animation: tick .35s var(--ease); } @keyframes tick { from { transform: scale(0) rotate(-40deg); } }
+.authForm .field > div button { position: absolute; right: 0; top: 6px; width: 44px; height: 44px; display: grid; place-items: center; color: var(--soft); }
+.field small:empty { display: none; }
+.forgot { display: flex; align-items: center; width: max-content; min-height: 36px; margin: -.8rem 0 1.2rem auto; font-weight: 620; color: var(--rust); }
+.authForm .btn.big { min-height: 60px; font-size: 1.12rem; }
+.formError:not(:empty) { margin-bottom: 1rem; } .authForm .formError { background: var(--clay); padding: .7rem 1rem; border-radius: 6px; }
+.stay { font-size: .92rem; color: var(--soft); margin-top: .9rem; }
+.swap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1.4rem; margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid var(--line); } .swap a { display: inline-flex; align-items: center; min-height: 36px; font-weight: 640; } .swap .guest { color: var(--soft); }
+.recovery { display: block; text-align: center; font: 700 clamp(1.2rem, 5vw, 1.7rem) ui-monospace, Consolas, monospace; background: var(--honey); border: 2px dashed #b98826; border-radius: 6px; padding: 1.3rem .5rem; margin: 1.3rem 0; user-select: all; }
+.shake { animation: shake .35s; } @keyframes shake { 25% { translate: -6px 0; } 75% { translate: 6px 0; } }
+@media (max-width: 820px) {
+  .auth { display: block; } .authArt { position: relative; height: auto; padding: 1rem 1.1rem 172px; } .authArt h2 { font-size: 1.9rem; max-width: 13em; } :lang(ta) .authArt h2 { font-size: 1.35rem; } .authSay { margin-top: 1.5rem; } .authSay p { display: none; } .authStreet { height: 165px; }
+  .authForm { display: block; padding: 1rem 1.3rem 2.4rem; } .authForm > header { position: absolute; z-index: 3; top: 1rem; right: 1rem; } .authForm > header .lang { background: rgba(0, 0, 0, .28); border-color: transparent; } .authForm > header .lang button { min-height: 34px; padding: 0 .55rem; font-size: .88rem; color: #efe6f7; } .authForm > header .lang [aria-pressed=true] { color: var(--deep); }
+  .authCard { margin: auto; } .authSub { margin-bottom: 1.4rem; }
+}

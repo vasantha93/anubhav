@@ -1,0 +1,7 @@
+flask>=3.1
+anthropic>=2.24
+pytest>=9
+waitress>=3
+scikit-learn>=1.9
+onnxruntime>=1.32
+tokenizers>=1.0

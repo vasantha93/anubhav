@@ -1,0 +1,106 @@
+# Written after the training questions, in different words. Do not train on these or tune the model on them.
+which|which shop will be good for a beginner like me
+which|got 30000 in hand, tell me something to start
+which|any small venture you would suggest
+which|ennaku oru nalla thozhil sollu
+which|எனக்கு எது சரியாக வரும்
+home|i have a small baby so can only work inside the house
+home|is it possible to run a tuition from my home
+home|வீட்டில் இருந்தபடியே சம்பாதிக்க வழி
+list|what all shops can you help with
+start|procedure for opening a bakery please
+start|teach me how a goat farm is set up
+start|i am a fresher, what is step one
+start|laundry kadai epdi thodanguvathu
+start|பேக்கரி ஆரம்பிக்க வழி சொல்லுங்கள்
+idea|does a juice shop make sense in salem
+idea|thinking of opening a gym near fairlands
+idea|minimum number of plates to sell each day
+idea|will a xerox shop run well
+idea|பூக்கடை வைத்தால் ஓடுமா
+earn|what will a tea stall give me every month
+earn|income of a salon owner
+earn|can i make 25000 per month with tailoring
+earn|டீ கடையில் மாசம் எவ்வளவு கிடைக்கும்
+money|what budget is required for a grocery
+money|any government scheme for ladies
+money|i am short of funds, who will lend me
+money|பேக்கரிக்கு எவ்வளவு செலவாகும்
+money|loan kidaikuma enaku
+buy|things to purchase for a beauty parlour
+buy|machinery for paper bag making
+buy|தையல் கடைக்கு என்ன வாங்கணும்
+risk|what are the common mistakes in poultry
+risk|what made other owners shut down
+risk|கோழிப் பண்ணையில் என்ன சிக்கல்
+place|suggest a street for my salon
+place|is gugai ok for a tiffin centre
+place|where will i find more students for tuition
+place|எந்த ஏரியாவில் கடை போடலாம்
+register|legal papers for a food business
+register|should i apply for gst number
+register|லைசென்ஸ் எடுக்கணுமா
+mentor|let me speak with somebody who already ran a bakery
+week|tell me my earnings for the past seven days
+interview|what will the manager ask me at the bank
+report|bank needs a business proposal document
+message|draft an offer message for my regulars
+emi|monthly payment on a 2 lakh loan
+emi|50000 கடன் வாங்கினால் தவணை என்ன
+compare|tea stall vs juice shop
+compare|better option among bakery and snacks
+compare|டெய்லரிங் நல்லதா பியூட்டி பார்லர் நல்லதா
+pricing|at what rate do i sell my cakes
+pricing|is offering 10 percent off a good idea
+pricing|பொருளுக்கு என்ன ரேட் வைக்கலாம்
+customers|ways to bring people into my new shop
+customers|no one has heard of my parlour
+customers|கடைக்கு ஆட்கள் வர என்ன செய்யலாம்
+lowsales|very few sales these days, help
+lowsales|my shop is running in loss
+lowsales|வியாபாரம் டல்லா இருக்கு
+rivals|another tailor started on my street
+rivals|supermarkets are taking my customers
+credit|neighbours keep buying and don't settle the bill
+credit|கடன் வாங்கியவர்கள் திருப்பித் தரவில்லை
+rent|landlord is asking for more rent
+rent|is a 50000 advance too much for a shop
+workers|need an assistant, what wages are fair
+workers|என் கடைக்கு வேலை ஆள் தேவை
+suppliers|where do shopkeepers get goods at wholesale rate
+waste|lot of leftover food at night
+waste|how do i bring my expenses down
+refused|bank manager said no to my application
+refused|can i get a loan with no property papers
+fraud|a man says pay 2000 and loan will come
+moneylender|finance company gives money on daily interest, shall i take
+online|how can i get my shop on zomato
+online|instagram la business panlama
+upi|how do i set up phonepe for my shop
+bankaccount|is a current account necessary
+tax|how is a small shop taxed
+insurance|what if my shop catches fire
+training|any place that teaches baking
+training|i never did this work before
+name|give me a catchy title for my boutique
+partner|starting with a friend, how do we split
+fear|what if i fail and lose everything
+fear|my parents are against my business
+time|i work in a company, can i do this in the evening
+season|how should i plan for pongal season
+complaint|customer shouted at me over a late delivery
+expand|thinking of opening another branch
+quality|how to make people return to my shop
+outside|i stay in namakkal, will this work for me
+terms|explain working capital
+terms|udyam na enna
+about|are you human
+about|did real people tell these stories
+privacy|will others see my sales figures
+thanks|thank you so much, very useful
+hello|good evening
+other|who is the captain of india team
+other|will it rain tomorrow
+other|suggest a good film
+other|what is 5th standard science syllabus
+other|நாளை மழை வருமா
